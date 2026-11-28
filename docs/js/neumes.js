@@ -662,15 +662,35 @@ neumes.forEach(function (ng, i)
     {
         ng.iu = '(' + ng.iu + ')';
     }
-    //### ISON RIGHT UPPRER ###
+    //### ISON LEFT UPPER ###
+    if (ng.ilu && iFS && iPar)
+    {
+        ng.ilu = '(' + ng.ilu + ')';
+    }
+    //### ISON RIGHT UPPER ###
     if (ng.iru && iFS && iPar)
     {
         ng.iru = '(' + ng.iru + ')';
+    }
+    //### ISON RIGHT UPPER 2 ###
+    if (ng.iru2 && iFS && iPar)
+    {
+        ng.iru2 = '(' + ng.iru2 + ')';
     }
     //### ISON AFTER (2) ###
     if (ng.i2 && iFS && iPar)
     {
         ng.i2 = '(' + ng.i2 + ')';
+    }
+    //### ISON RIGHT AFTER (2) ###
+    if (ng.i2r && iFS && iPar)
+    {
+        ng.i2r = '(' + ng.i2r + ')';
+    }
+    //### ISON RIGHT UPPER AFTER (2) ###
+    if (ng.i2ru && iFS && iPar)
+    {
+        ng.i2ru = '(' + ng.i2ru + ')';
     }
     //### NEUMES TITLE ###
     if (ng.nt)
@@ -1483,6 +1503,21 @@ neumes.forEach(function (ng, i)
                 t: ng.iu
             });
         }
+        //### ISON LEFT UPPER ###
+        if (ng.ilu && iFS)
+        {
+            setFont('ison');
+            var iluWidth = doc.getTextWidth(ng.ilu);
+            var iluHeight = doc.internal.getLineHeight();
+            var xOffset = iluWidth / 3;
+            var yOffset = iluHeight / 6;
+            texts.push({
+                f: 'ison',
+                x: currentX - xOffset,
+                y: ngY - isonDistance - yOffset,
+                t: ng.ilu
+            });
+        }
         //### NEUMES ###
         if (hasOpenTypeMarks)
         {
@@ -2211,6 +2246,20 @@ neumes.forEach(function (ng, i)
                 t: ng.iru
             });
         }
+        //### ISON RIGHT UPPER 2 ###
+        if (ng.iru2 && iFS)
+        {
+            setFont('ison');
+            var iru2Width = doc.getTextWidth(ng.iru2);
+            var iru2Height = doc.internal.getLineHeight();
+            var yOffset = iru2Height / 6;
+            texts.push({
+                f: 'ison',
+                x: currentX - iru2Width + 2,
+                y: ngY - isonDistance - yOffset,
+                t: ng.iru2
+            });
+        }
         //### LYRICS ###
         if (ng.l && lFS)
         {
@@ -2441,6 +2490,34 @@ neumes.forEach(function (ng, i)
                     x: currentX,
                     y: ngY,
                     t: ng.o2
+                });
+            }
+            //### ISON RIGHT AFTER (2) ###
+            if (ng.i2r && iFS)
+            {
+                setFont('ison');
+                var i2rWidth = doc.getTextWidth(ng.i2r);
+                var xOffset = n2Width - i2rWidth - 2;
+                textsAfter.push({
+                    f: 'ison',
+                    x: currentX + xOffset,
+                    y: ngY - isonDistance,
+                    t: ng.i2r
+                });
+            }
+            //### ISON RIGHT UPPER AFTER (2) ###
+            if (ng.i2ru && iFS)
+            {
+                setFont('ison');
+                var i2ruWidth = doc.getTextWidth(ng.i2ru);
+                var i2ruHeight = doc.internal.getLineHeight();
+                var xOffset = n2Width - i2ruWidth - 2;
+                var yOffset = i2ruHeight / 6;
+                textsAfter.push({
+                    f: 'ison',
+                    x: currentX + xOffset,
+                    y: ngY - isonDistance - yOffset,
+                    t: ng.i2ru
                 });
             }
             //### LYRICS AFTER (2) ###
