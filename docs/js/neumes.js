@@ -1814,6 +1814,42 @@ neumes.forEach(function (ng, i)
                 t: ng.nu
             });
         }
+        //### NEUMES UPPER LEFTER ###
+        if (ng.nul)
+        {
+            setFont('neumes');
+            // if (keys[ng.nul])
+            // {
+            //     ng.nul = keys[ng.nul];
+            // }
+            var nHeight = doc.internal.getLineHeight();
+            var xOffset = nWidth / 5.5;
+            var yOffset = nHeight / 5.5;
+            texts.push({
+                f: 'neumes',
+                x: currentX - xOffset,
+                y: ngY - yOffset,
+                t: ng.nul
+            });
+        }
+        //### NEUMES UPPER MIDDLE ###
+        if (ng.num)
+        {
+            setFont('neumes');
+            // if (keys[ng.num])
+            // {
+            //     ng.nu = keys[ng.num];
+            // }
+            var nHeight = doc.internal.getLineHeight();
+            var xOffset = nWidth / 5.5;
+            var yOffset = nHeight / 5.5;
+            texts.push({
+                f: 'neumes',
+                x: currentX + xOffset,
+                y: ngY - yOffset,
+                t: ng.num
+            });
+        }
         //### CHRONOS BEFORE ###
         if (ng.cb)
         {
