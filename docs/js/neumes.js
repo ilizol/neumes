@@ -286,6 +286,7 @@ var h4FS = fontSizesConfig.h4FS !== undefined ? fontSizesConfig.h4FS : 18;
 var tFS = fontSizesConfig.tFS !== undefined ? fontSizesConfig.tFS : 16;
 var t2FS = fontSizesConfig.t2FS !== undefined ? fontSizesConfig.t2FS : 14;
 var dFS = fontSizesConfig.dFS !== undefined ? fontSizesConfig.dFS : 40;
+var dsFS = fontSizesConfig.dsFS !== undefined ? fontSizesConfig.dsFS : 30;
 var nFS = fontSizesConfig.nFS !== undefined ? fontSizesConfig.nFS : 30;
 var eFS = fontSizesConfig.eFS !== undefined ? fontSizesConfig.eFS : nFS;
 var iFS = fontSizesConfig.iFS !== undefined ? fontSizesConfig.iFS : 12;
@@ -303,6 +304,7 @@ var header4FontSize = h4FS;
 var titleFontSize = tFS;
 var title2FontSize = t2FS;
 var dropcapsFontSize = dFS;
+var dropcapsSmallFontSize = dsFS;
 var neumesFontSize = nFS;
 var fthoraFontSize = nFS;
 var fthoraInfoFontSize = nFS;
@@ -335,6 +337,7 @@ var h4FC = "black";
 var tFC = "red";
 var t2FC = "red";
 var dFC = "red";
+var dsFC = "red";
 var nFC = "black";
 var fFC = "red";
 var fiFC = "red";
@@ -356,6 +359,7 @@ var header4FontColor = h4FC;
 var titleFontColor = tFC;
 var title2FontColor = t2FC;
 var dropcapsFontColor = dFC;
+var dropcapsSmallFontColor = dsFC;
 var neumesFontColor = nFC;
 var fthoraFontColor = fFC;
 var fthoraInfoFontColor = fiFC;
@@ -546,6 +550,13 @@ neumes.forEach(function (ng, i)
         setFont('dropcaps');
         var dWidth = doc.getTextWidth(ng.d);
         ngWidth += dWidth;
+    }
+    //### DROPCAPS SMALL ###
+    if (ng.ds)
+    {
+        setFont('dropcaps_small');
+        var dsWidth = doc.getTextWidth(ng.ds);
+        ngWidth += dsWidth;
     }
     //### MARTYRIA ###
     if (ng.m)
@@ -1182,6 +1193,16 @@ neumes.forEach(function (ng, i)
             x: ngX,
             y: ngY + lyricsDistance,
             t: ng.d
+        });
+    }
+    //### DROPCAPS SMALL ###
+    if (ng.ds)
+    {
+        texts.push({
+            f: 'dropcaps_small',
+            x: ngX,
+            y: ngY + lyricsDistance,
+            t: ng.ds
         });
     }
     //### WORD BREAK ###
@@ -2135,6 +2156,22 @@ neumes.forEach(function (ng, i)
                 });
                 lxOffset += sWidth;
             }
+            //### SPECIAL AFTER ###
+            if (ng.sa)
+            {
+                setFont('special');
+                var saWidth = doc.getTextWidth(ng.sa);
+                var saHeight = doc.internal.getLineHeight();
+                var xOffset = (nWidth / 2) + (saWidth / 2);
+                var yOffset = saHeight / 16;
+                texts.push({
+                    f: 'special',
+                    x: ngX + xOffset,
+                    y: ngY + lyricsDistance + yOffset,
+                    t: ng.sa
+                });
+                lxOffset -= (saWidth / 2);
+            }
             //### SPECIAL UPPER ###
             if (ng.su)
             {
@@ -2195,7 +2232,7 @@ neumes.forEach(function (ng, i)
                 setFont('fthora');
                 var fHeight = doc.internal.getLineHeight();
                 var yOffset = fHeight / 18;
-                texts.push({
+                textsAfter.push({
                     f: 'fthora',
                     x: currentX,
                     y: ngY - yOffset,
@@ -2229,7 +2266,7 @@ neumes.forEach(function (ng, i)
             if (ng.f2a)
             {
                 var xOffset = n2Width;
-                texts.push({
+                textsAfter.push({
                     f: 'fthora',
                     x: currentX + xOffset,
                     y: ngY,
@@ -2240,7 +2277,7 @@ neumes.forEach(function (ng, i)
             if (ng.f2am)
             {
                 var xOffset = n2Width - n2Width / 6;
-                texts.push({
+                textsAfter.push({
                     f: 'fthora',
                     x: currentX + xOffset,
                     y: ngY,
@@ -2289,7 +2326,7 @@ neumes.forEach(function (ng, i)
             if (ng.cr2)
             {
                 var xOffset = n2Width + nWidth / 12;
-                texts.push({
+                textsAfter.push({
                     f: 'chronos',
                     x: currentX + xOffset,
                     y: ngY,
@@ -2300,7 +2337,7 @@ neumes.forEach(function (ng, i)
             if (ng.e2)
             {
                 var xOffset = n2Width;
-                texts.push({
+                textsAfter.push({
                     f: 'eteron',
                     x: currentX + xOffset,
                     y: ngY,
@@ -2310,7 +2347,7 @@ neumes.forEach(function (ng, i)
             //### OLD AFTER (2) ###
             if (ng.o2)
             {
-                texts.push({
+                textsAfter.push({
                     f: 'old',
                     x: currentX,
                     y: ngY,
