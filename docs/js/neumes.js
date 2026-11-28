@@ -2426,6 +2426,16 @@ neumes.forEach(function (ng, i)
                 y: ngY + martyriaDistance,
                 t: ng.m
             });
+            //### MARTYRIA AFTER UPPER ###
+            if (ng.mau)
+            {
+                texts.push({
+                    f: 'martyria',
+                    x: currentX,
+                    y: ngY - lyricsDistance / 3.5,
+                    t: ng.mau
+                });
+            }
             /*
             if (ng.l && lFS)
             {
@@ -2650,6 +2660,17 @@ neumes.forEach(function (ng, i)
                 x: currentX + 1.725 * ngWidth,
                 y: ngY + ngWidth / 1.725,
                 t: ng.mda
+            });
+        }
+        //### MARTYRIA AFTER UPPER ###
+        if (ng.mau)
+        {
+            var xOffset = bWidth / 1.75;
+            texts.push({
+                f: 'martyria',
+                x: currentX - xOffset,
+                y: ngY - lyricsDistance / 3.5,
+                t: ng.mau
             });
         }
     }
