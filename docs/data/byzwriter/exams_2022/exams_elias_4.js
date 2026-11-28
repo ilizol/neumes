@@ -266,7 +266,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "D",
-        "r": "3",
+        "ru": "3",
         "l": "θα",
         //###### MARTYRIA ######
         "m": "ad>"
@@ -681,7 +681,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "s;",
-        "r": "3",
+        "ru": "3",
         "l": "ται",
         //###### MARTYRIA ######
         "m": "ad>"
@@ -817,7 +817,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "D",
-        "r": "3",
+        "ru": "3",
         "l": "θα"
     },
     //{ "br": "wd" }, // WORD BREAK

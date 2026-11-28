@@ -162,7 +162,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "ir": "Ν",
         "l": "σα",
         "n2": "\\" // DIASTOLE
@@ -312,7 +312,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "ir": "Δ",
         "l": "σα",
         "n2": "\\" // DIASTOLE
@@ -420,7 +420,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "ir": "Γ",
         "l": "χει",
         "n2": "\\" // DIASTOLE
@@ -489,7 +489,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "τη",
         "n2": "\\" // DIASTOLE
     },
@@ -721,7 +721,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "s,",
-        "r": "4",
+        "ru": "4",
         "l": "γω"
     },
     {
@@ -964,7 +964,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "με",
         "n2": "\\" // DIASTOLE
     },
@@ -1311,7 +1311,7 @@ neumes.push(
     { "b": "0" }, // BREATH
     {
         "n": "a",
-        "i": "Γ",
+        "iu": "Γ",
         "l": "και",
         "n2": "\\" // DIASTOLE
     },
@@ -1388,7 +1388,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "μω",
         "n2": "\\" // DIASTOLE
     },
@@ -1548,14 +1548,14 @@ neumes.push(
         "l": "α",
         "n2": "ΦΓ",
         "cr2": "[",
-        "i2ru": "Κ",
+        "i2r": "Κ",
         "l2": "α"
     },
     {
         "nb": "\\", // DIASTOLE
         "v": "x",
         "n": "s",
-        "r": "4",
+        "ru": "4",
         "l": "με"
     },
     {
@@ -1812,7 +1812,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "ο",
         "n2": "\\" // DIASTOLE
     },

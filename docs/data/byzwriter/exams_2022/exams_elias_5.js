@@ -145,7 +145,7 @@ neumes.push(
         "nb": "\\", // DIASTOLE
         "v": "x",
         "n": "s",
-        "r": "4",
+        "ru": "4",
         "l": "ω",
         "n2": "d.",
         "l2": "ω",
@@ -282,7 +282,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "s,",
-        "r": "4",
+        "ru": "4",
         "l": "α",
         //###### MARTYRIA RIGHT ####
         "mr": "cd."
@@ -423,7 +423,7 @@ neumes.push(
     //{ "br": "wd" }, // WORD BREAK
     {
         "nb": "\\", // DIASTOLE
-        "r": "4",
+        "ru": "4",
         "n": "s,",
         "l": "σε",
         //###### MARTYRIA ######
@@ -542,7 +542,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "ξαν",
         //###### MARTYRIA RIGHT ####
         "mr": "cd."
@@ -860,7 +860,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "μα",
         //###### MARTYRIA RIGHT ####
         "mr": "cd."
@@ -1239,7 +1239,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "σμου",
         //###### MARTYRIA RIGHT ####
         "mr": "cd."
@@ -1452,7 +1452,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "μας",
         //###### MARTYRIA RIGHT ####
         "mr": "cd."
@@ -1658,7 +1658,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "μην",
         //###### MARTYRIA RIGHT ####
         "mr": "cd."
@@ -1938,7 +1938,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "νος",
         //###### MARTYRIA RIGHT ####
         "mr": "cd."
@@ -1996,7 +1996,7 @@ neumes.push(
         "nb": "\\", // DIASTOLE
         "v": "x",
         "n": "s",
-        "r": "4",
+        "ru": "4",
         "l": "ε",
         "n2": "d.",
         "l2": "ε",
@@ -2141,7 +2141,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "s,",
-        "r": "4",
+        "ru": "4",
         "l": "μας",
         //###### MARTYRIA RIGHT ####
         "mr": "cd."
@@ -2364,7 +2364,7 @@ neumes.push(
         "nb": "\\", // DIASTOLE
         "v": "x",
         "n": "s",
-        "r": "4",
+        "ru": "4",
         "l": "νο",
         "n2": "d.",
         "l2": "ον"
@@ -2790,7 +2790,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "sm",
-        "r": "4",
+        "ru": "4",
         "l": "σοι",
         //###### MARTYRIA RIGHT ####
         "mr": "cd."

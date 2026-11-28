@@ -687,6 +687,11 @@ neumes.forEach(function (ng, i)
     {
         ng.i2r = '(' + ng.i2r + ')';
     }
+    //### ISON UPPER AFTER (2) ###
+    if (ng.i2u && iFS && iPar)
+    {
+        ng.i2u = '(' + ng.i2u + ')';
+    }
     //### ISON RIGHT UPPER AFTER (2) ###
     if (ng.i2ru && iFS && iPar)
     {
@@ -1472,7 +1477,7 @@ neumes.forEach(function (ng, i)
         {
             setFont('rythm');
             var ruHeight = doc.internal.getLineHeight();
-            var yOffset = ruHeight / 1.25;
+            var yOffset = ruHeight / 6;
             texts.push({
                 f: 'rythm',
                 x: currentX,
@@ -2374,6 +2379,19 @@ neumes.forEach(function (ng, i)
                     x: currentX,
                     y: ngY - isonDistance,
                     t: ng.i2
+                });
+            }
+            //### ISON UPPER AFTER (2) ###
+            if (ng.i2u && iFS)
+            {
+                setFont('ison');
+                var i2uHeight = doc.internal.getLineHeight();
+                var yOffset = i2uHeight / 6;
+                textsAfter.push({
+                    f: 'ison',
+                    x: currentX,
+                    y: ngY - isonDistance - yOffset,
+                    t: ng.i2u
                 });
             }
             //### FTHORA AFTER (2) ###
