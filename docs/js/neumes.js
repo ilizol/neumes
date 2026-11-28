@@ -2009,11 +2009,45 @@ neumes.forEach(function (ng, i)
             // {
             //     ng.nr = keys[ng.nr];
             // }
+            var xOffset = nWidth / 8;
             texts.push({
                 f: 'neumes',
-                x: currentX + nWidth / 8,
+                x: currentX + xOffset,
                 y: ngY,
                 t: ng.nr
+            });
+        }
+        //### NEUMES UPPER RIGHTER ###
+        if (ng.nur)
+        {
+            // if (keys[ng.nur])
+            // {
+            //     ng.nur = keys[ng.nur];
+            // }
+            var nHeight = doc.internal.getLineHeight();
+            var xOffset = nWidth / 8;
+            var yOffset = nHeight / 18;
+            texts.push({
+                f: 'neumes',
+                x: currentX + xOffset,
+                y: ngY - yOffset,
+                t: ng.nur
+            });
+        }
+        //### NEUMES LOWER AFTER ###
+        if (ng.nla)
+        {
+            // if (keys[ng.nla])
+            // {
+            //     ng.nla = keys[ng.nla];
+            // }
+            var nHeight = doc.internal.getLineHeight();
+            var yOffset = nHeight / 3;
+            texts.push({
+                f: 'neumes',
+                x: currentX,
+                y: ngY + yOffset,
+                t: ng.nla
             });
         }
         //### FTHORA MIDDLE AFTER ###
@@ -2303,7 +2337,7 @@ neumes.forEach(function (ng, i)
                     t: ng.n2
                 });
             }
-            //### FTHORA AFTER AFTER (2) ###
+            //### FTHORA AFTER (2) ###
             if (ng.f2a)
             {
                 var xOffset = n2Width;
@@ -2314,15 +2348,29 @@ neumes.forEach(function (ng, i)
                     t: ng.f2a
                 });
             }
-            //### FTHORA AFTER MIDDLE AFTER (2) ###
-            if (ng.f2am)
+            //### FTHORA MIDDLE AFTER (2) ###
+            if (ng.f2ma)
             {
                 var xOffset = n2Width - n2Width / 6;
                 textsAfter.push({
                     f: 'fthora',
                     x: currentX + xOffset,
                     y: ngY,
-                    t: ng.f2am
+                    t: ng.f2ma
+                });
+            }
+            //### FTHORA LOWER AFTER (2) ###
+            if (ng.f2la)
+            {
+                setFont('fthora');
+                var fHeight = doc.internal.getLineHeight();
+                var xOffset = n2Width;
+                var yOffset = fHeight / 14;
+                textsAfter.push({
+                    f: 'fthora',
+                    x: currentX + xOffset,
+                    y: ngY + yOffset,
+                    t: ng.f2la
                 });
             }
             //### CHRONOS AFTER (2) ###
