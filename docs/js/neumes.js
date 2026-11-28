@@ -202,6 +202,8 @@ var title2Font = "Alegreya-Medium";
 //### DROPCAPS
 //var dropcapsFont = "Alegreya-BoldItalic";
 var dropcapsFont = "Alegreya-Bold";
+//### DROPCAPS SMALL
+var dropcapsSmallFont = "Alegreya-Bold";
 //### MUSIC FONT FAMILY
 var musicFontFamily = window.musicFontFamily || "NeumeSans";
 //var musicFontFamily = "Almouzios";
@@ -2358,6 +2360,38 @@ neumes.forEach(function (ng, i)
             if (ng.l2 && lFS)
             {
                 l2xOffset += (n2Width / 2) - (l2Width / 2);
+                //### SPECIAL AFTER (2) ###
+                if (ng.s2)
+                {
+                    setFont('special');
+                    var s2Width = doc.getTextWidth(ng.s2);
+                    l2xOffset -= s2Width / 2;
+                    var s2Height = doc.internal.getLineHeight();
+                    var yOffset = s2Height / 16;
+                    textsAfter.push({
+                        f: 'special',
+                        x: currentX + l2xOffset,
+                        y: ngY + lyricsDistance + yOffset,
+                        t: ng.s2
+                    });
+                    l2xOffset += s2Width;
+                }
+                //### SPECIAL UPPER AFTER (2) ###
+                if (ng.s2u)
+                {
+                    setFont('special');
+                    var s2uWidth = doc.getTextWidth(ng.s2u);
+                    l2xOffset -= s2uWidth / 2;
+                    var s2uHeight = doc.internal.getLineHeight();
+                    var yOffset = s2uHeight / 32;
+                    textsAfter.push({
+                        f: 'special',
+                        x: currentX + l2xOffset,
+                        y: ngY + lyricsDistance + yOffset,
+                        t: ng.s2u
+                    });
+                    l2xOffset += s2uWidth;
+                }
                 textsAfter.push({
                     f: 'lyrics',
                     x: currentX + l2xOffset,

@@ -51,6 +51,13 @@ function setFont(type)
         doc.setFontSize(dropcapsFontSize);
         color = dropcapsFontColor;
     }
+    //### DROPCAPS SMALL ###
+    else if (type == 'dropcaps_small')
+    {
+        doc.setFont(dropcapsSmallFont);
+        doc.setFontSize(dropcapsSmallFontSize);
+        color = dropcapsSmallFontColor;
+    }
     //### NEUMES ###
     else if (type == 'neumes')
     {
