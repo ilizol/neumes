@@ -1507,6 +1507,32 @@ neumes.forEach(function (ng, i)
                 t: ng.fi
             });
         }
+        //### FTHORA INFO UPPER ###
+        if (ng.fiu)
+        {
+            setFont('fthoraInfo');
+            var fiHeight = doc.internal.getLineHeight();
+            var yOffset = fiHeight / 18;
+            texts.push({
+                f: 'fthoraInfo',
+                x: currentX,
+                y: ngY - yOffset,
+                t: ng.fiu
+            });
+        }
+        //### FTHORA INFO UPPER 2 ###
+        if (ng.fiu2)
+        {
+            setFont('fthoraInfo');
+            var fiHeight = doc.internal.getLineHeight();
+            var yOffset = fiHeight / 3.5;
+            texts.push({
+                f: 'fthoraInfo',
+                x: currentX,
+                y: ngY - yOffset,
+                t: ng.fiu2
+            });
+        }
         //### FTHORA ###
         if (ng.f)
         {
@@ -2098,6 +2124,19 @@ neumes.forEach(function (ng, i)
                 x: currentX,
                 y: ngY,
                 t: ng.fia
+            });
+        }
+        //### FTHORA INFO AFTER UPPER ###
+        if (ng.fiau)
+        {
+            setFont('fthoraInfo');
+            var fiHeight = doc.internal.getLineHeight();
+            var yOffset = fiHeight / 18;
+            texts.push({
+                f: 'fthoraInfo',
+                x: currentX,
+                y: ngY - yOffset,
+                t: ng.fiau
             });
         }
         //### RYTHM RIGHT ###
