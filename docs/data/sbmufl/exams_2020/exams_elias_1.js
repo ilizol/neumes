@@ -343,8 +343,8 @@ neumes.push(
         "l": "σω"
     },
     {
-        "qru": "z",
         "n": "\uE001", // oligon
+        "q": "\uE0A1", // psifiston
         "l": "με"
     },
     {
@@ -374,8 +374,8 @@ neumes.push(
         "l": "φα"
     },
     {
-        "qru": "z",
         "n": "\uE001", // oligon
+        "q": "\uE0A1", // psifiston
         "l": "γει"
     },
     {
@@ -506,8 +506,8 @@ neumes.push(
         "l": "α"
     },
     {
-        "qr": "z",
         "n": "\uE004", // oligonKentimaAbove
+        "q": "\uE0A1", // psifiston
         "l": "πε"
     },
     {
@@ -699,8 +699,8 @@ neumes.push(
         "l": "λου"
     },
     {
-        "qr": "z",
         "n": "\uE003", // oligonKentimaBelow
+        "q": "\uE0A1", // psifiston
         "l": "θη"
     },
     {
@@ -760,8 +760,8 @@ neumes.push(
         "l": "δε"
     },
     {
-        "qru": "z",
         "n": "\uE001", // oligon
+        "q": "\uE0A1", // psifiston
         "l": "σπο"
     },
     {
@@ -819,8 +819,8 @@ neumes.push(
         "l": "δα"
     },
     {
-        "qru": "z",
         "n": "\uE084", // oligonIsonKentimata
+        "q": "\uE0A1", // psifiston
         "l": "σκα"
     },
     {
