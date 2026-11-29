@@ -600,6 +600,7 @@ neumes.push(
         "l": "μα"
     },
     { "b": "0" }, // BREATH
+    { "br": "wd" }, // WORD BREAK
     {
         "n": "s",
         "c": "[",
