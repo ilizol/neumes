@@ -893,7 +893,8 @@ neumes.push(
         "l": "α"
     },
     {
-        "n": "f7:",
+        "n": "\uE060", // petastiApostrofos
+        "np": "\uE0D1", // klasmaBelow
         "fa": "π",
         "i": "Π",
         "l": "σχα"
