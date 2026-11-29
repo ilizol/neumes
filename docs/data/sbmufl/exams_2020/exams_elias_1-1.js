@@ -436,7 +436,7 @@ neumes.push(
         "l": "ε"
     },
     {
-        "n": "dd",
+        "n": "\uE021\uE021", // apostrofos, apostrofos
         "l": "στει"
     },
     {
@@ -899,7 +899,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "dd",
+        "n": "\uE021\uE021", // apostrofos, apostrofos
         "l": "με"
     },
     {

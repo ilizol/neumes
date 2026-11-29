@@ -439,7 +439,7 @@ neumes.push(
     },
     {
         "v": "\uE0A0", // vareia
-        "n": "dd",
+        "n": "\uE021\uE021", // apostrofos, apostrofos
         "l": "στει"
     },
     {
