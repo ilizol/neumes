@@ -70,7 +70,7 @@ neumes.push(
     },
     { "b": "0" }, // BREATH
     {
-        "n": "dg",
+        "n": "\uE021\uE081", // apostrofos, kentimata
         "l": "του"
     },
     { "br": "wd" }, // WORD BREAK
@@ -507,7 +507,7 @@ neumes.push(
         "l": "αν"
     },
     {
-        "n": "dg",
+        "n": "\uE021\uE081", // apostrofos, kentimata
         "l": "τι"
     },
     { "br": "wd" }, // WORD BREAK
@@ -694,7 +694,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "dg",
+        "n": "\uE021\uE081", // apostrofos, kentimata
         "l": " αυ"
     },
     {
@@ -800,7 +800,7 @@ neumes.push(
         "l": "α"
     },
     {
-        "n": "dg",
+        "n": "\uE021\uE081", // apostrofos, kentimata
         "l": "λος"
     },
     { "br": "wd" }, // WORD BREAK

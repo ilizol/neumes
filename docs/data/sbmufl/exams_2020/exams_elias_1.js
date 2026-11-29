@@ -75,7 +75,7 @@ neumes.push(
     },
     { "b": "0" }, // BREATH
     {
-        "n": "dg",
+        "n": "\uE021\uE081", // apostrofos, kentimata
         "l": "του"
     },
     { "br": "wd" }, // WORD BREAK
@@ -819,7 +819,7 @@ neumes.push(
         "l": "α"
     },
     {
-        "n": "dg",
+        "n": "\uE021\uE081", // apostrofos, kentimata
         "l": "λος"
     },
     { "br": "wd" }, // WORD BREAK
