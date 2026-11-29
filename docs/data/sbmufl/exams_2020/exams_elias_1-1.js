@@ -214,7 +214,8 @@ neumes.push(
         "l": "θη"
     },
     {
-        "n": "f:",
+        "n": "\uE041", // petasti
+        "np": "\uE0D1", // klasmaBelow
         "l": "ται"
     },
     // { "br": "wd" }, // WORD BREAK
