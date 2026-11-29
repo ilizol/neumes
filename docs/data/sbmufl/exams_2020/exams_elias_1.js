@@ -256,7 +256,7 @@ neumes.push(
     },
     {
         "n": "\uE082", // oligonKentimataBelow
-        "c": "y",
+        "c": "\uE0F4", // digorgon
         "l": "α"
     },
     {
