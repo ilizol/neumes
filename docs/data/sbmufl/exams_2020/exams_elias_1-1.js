@@ -147,7 +147,8 @@ neumes.push(
     },
     {
         "v": "\uE0A0", // vareia
-        "n": "Dh",
+        "n": "\uE021\uE023", // apostrofos, yporroi
+        "np": "\uE0D0", // klasmaAbove
         "c": "{",
         "l": "νι"
     },
@@ -382,7 +383,8 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "v": "\uE0A0", // vareia
-        "n": "Dh",
+        "n": "\uE021\uE023", // apostrofos, yporroi
+        "np": "\uE0D0", // klasmaAbove
         "c": "{",
         "l": "Πα"
     },
@@ -922,7 +924,8 @@ neumes.push(
     },
     {
         "v": "\uE0A0", // vareia
-        "n": "Dh",
+        "n": "\uE021\uE023", // apostrofos, yporroi
+        "np": "\uE0D0", // klasmaAbove
         "c": "{",
         "l": "τω"
     },
