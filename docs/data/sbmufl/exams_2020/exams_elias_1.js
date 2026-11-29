@@ -130,7 +130,8 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "s;",
+        "n": "\uE000", // ison
+        "np": "\uE0D0", // klasmaAbove
         "l": "Βη"
     },
     {
@@ -154,7 +155,8 @@ neumes.push(
         "l": "ι"
     },
     {
-        "n": "s;",
+        "n": "\uE000", // ison
+        "np": "\uE0D0", // klasmaAbove
         "l": "αν",
         //###### MARTYRIA ######
         "m": "ap"
@@ -263,7 +265,8 @@ neumes.push(
         "l2": " αυ"
     },
     {
-        "n": "s;",
+        "n": "\uE000", // ison
+        "np": "\uE0D0", // klasmaAbove
         "l": "τω",
         //###### MARTYRIA ######
         "m": "ap"
@@ -398,7 +401,8 @@ neumes.push(
     },
     {
         "nb": "\\", // DIASTOLE
-        "n": "s;",
+        "n": "\uE000", // ison
+        "np": "\uE0D0", // klasmaAbove
         "r": "3",
         "l": "σχα",
         //###### MARTYRIA ######
@@ -788,7 +792,8 @@ neumes.push(
         "l": "α"
     },
     {
-        "n": "s;",
+        "n": "\uE000", // ison
+        "np": "\uE0D0", // klasmaAbove
         "l": "τε",
         //###### MARTYRIA ######
         "m": "ap"
@@ -839,7 +844,8 @@ neumes.push(
         "l2": "ε"
     },
     {
-        "n": "s;",
+        "n": "\uE000", // ison
+        "np": "\uE0D0", // klasmaAbove
         "l": "γει"
     },
     //###### MARTYRIA ######
@@ -928,7 +934,8 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "s;",
+        "n": "\uE000", // ison
+        "np": "\uE0D0", // klasmaAbove
         "l": "Μα"
     },
     {
