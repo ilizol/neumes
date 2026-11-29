@@ -320,7 +320,7 @@ neumes.push(
     },
     {
         "v": "\uE0A0", // vareia
-        "n": "sΔ",
+        "n": "\uE020", // isonApostrofos
         "l": "λεις"
     },
     { "b": "0" }, // BREATH

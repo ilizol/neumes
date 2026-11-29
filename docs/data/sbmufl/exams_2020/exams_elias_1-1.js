@@ -618,7 +618,8 @@ neumes.push(
         "l": "υ"
     },
     {
-        "n": "J;",
+        "n": "\uE026", // elafronApostrofos
+        "np": "\uE0D0", // klasmaAbove
         "l": "δα"
     },
     { "n": "\\" }, // DIASTOLE
