@@ -701,7 +701,7 @@ neumes.push(
     },
     {
         "qr": "z",
-        "n": "\uE004", // oligonKentimaAbove
+        "n": "\uE003", // oligonKentimaBelow
         "l": "θη"
     },
     {
