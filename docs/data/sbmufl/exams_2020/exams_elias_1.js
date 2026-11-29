@@ -404,7 +404,7 @@ neumes.push(
         "m": "ap"
     },
     {
-        "n": "aQ",
+        "n": "\uE004", // oligonKentimaAbove
         "l": "ο"
     },
     { "n": "\\" }, // DIASTOLE
@@ -496,7 +496,7 @@ neumes.push(
     },
     {
         "qr": "z",
-        "n": "aq",
+        "n": "\uE004", // oligonKentimaAbove
         "l": "πε"
     },
     {
@@ -689,7 +689,7 @@ neumes.push(
     },
     {
         "qr": "z",
-        "n": "aq",
+        "n": "\uE004", // oligonKentimaAbove
         "l": "θη"
     },
     {
