@@ -463,7 +463,7 @@ neumes.push(
         "m": "sd"
     },
     {
-        "n": "Φ",
+        "n": "\uE001", // oligon
         "l": "α"
     },
     { "n": "\\" }, // DIASTOLE
@@ -627,7 +627,7 @@ neumes.push(
         "l": "α"
     },
     {
-        "n": "Φ",
+        "n": "\uE001", // oligon
         "l": "τος"
     },
     { "b": "0" }, // BREATH

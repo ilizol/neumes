@@ -127,7 +127,7 @@ neumes.push(
     },
     { "b": "0" }, // BREATH
     {
-        "n": "Φ",
+        "n": "\uE001", // oligon
         "l": "εις"
     },
     { "br": "wd" }, // WORD BREAK
@@ -172,7 +172,7 @@ neumes.push(
     },
     // { "br": "wd" }, // WORD BREAK
     {
-        "n": "Φ",
+        "n": "\uE001", // oligon
         "l": "προ"
     },
     { "n": "\\" }, // DIASTOLE
@@ -452,7 +452,7 @@ neumes.push(
         "m": "sd"
     },
     {
-        "n": "Φ",
+        "n": "\uE001", // oligon
         "l": "α"
     },
     { "n": "\\" }, // DIASTOLE
@@ -548,7 +548,7 @@ neumes.push(
         "l": "σε"
     },
     {
-        "n": "Φ",
+        "n": "\uE001", // oligon
         "l": "τε"
     },
     { "n": "\\" }, // DIASTOLE
