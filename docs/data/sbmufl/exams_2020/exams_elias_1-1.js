@@ -152,7 +152,7 @@ neumes.push(
         "np": "\uE0D0", // klasmaAbove
         "n2": "\uE023", // yporroi
         "c2": "\uE0F0", // gorgonAbove
-        "l": "νι"
+        "lm": "νι"
     },
     {
         "qr": "b",
@@ -393,7 +393,7 @@ neumes.push(
         "np": "\uE0D0", // klasmaAbove
         "n2": "\uE023", // yporroi
         "c2": "\uE0F0", // gorgonAbove
-        "l": "Πα"
+        "lm": "Πα"
     },
     {
         "qr": "b",
@@ -938,7 +938,7 @@ neumes.push(
         "np": "\uE0D0", // klasmaAbove
         "n2": "\uE023", // yporroi
         "c2": "\uE0F0", // gorgonAbove
-        "l": "τω"
+        "lm": "τω"
     },
     {
         "qr": "b",

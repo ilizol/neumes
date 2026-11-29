@@ -791,6 +791,12 @@ neumes.forEach(function (ng, i)
         setFont('lyrics');
         var lWidth = doc.getTextWidth(ng.l);
     }
+    //### LYRICS MIDDLE ###
+    if (ng.lm && lFS)
+    {
+        setFont('lyrics');
+        var lmWidth = doc.getTextWidth(ng.lm);
+    }
     //### LYRICS AFTER (2) ###
     if (ng.l2 && lFS)
     {
@@ -2369,6 +2375,7 @@ neumes.forEach(function (ng, i)
         //### NEUMES AFTER (2) ###
         if (ng.n2)
         {
+            var lmxOffset = 0;
             var l2xOffset = 0;
             currentX += charSpace;
             //### ISON AFTER (2) ###
@@ -2572,6 +2579,17 @@ neumes.forEach(function (ng, i)
                     x: currentX + xOffset,
                     y: ngY - isonDistance - yOffset,
                     t: ng.i2ru
+                });
+            }
+            //### LYRICS MIDDLE ###
+            if (ng.lm && lFS)
+            {
+                lmxOffset += (nWidth / 2) + (n2Width / 2) - (lmWidth / 2);
+                textsAfter.push({
+                    f: 'lyrics',
+                    x: currentX - nWidth + lmxOffset,
+                    y: ngY + lyricsDistance,
+                    t: ng.lm
                 });
             }
             //### LYRICS AFTER (2) ###
