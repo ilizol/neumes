@@ -28,7 +28,7 @@ neumes.push(
     //###### DROPCAP ######
     { "d": "Π" },
     {
-        "n": "ae",
+        "n": "\uE005", // oligonYpsiliRight
         "i": "Π",
         "l": "ρο"
     },
