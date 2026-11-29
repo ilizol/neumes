@@ -45,7 +45,7 @@ neumes.push(
         "n": "\uE021", // apostrofos
         "l": "η",
         "n2": "\uE021", // apostrofos
-        "cm2": "]",
+        "c2": "\uE0F0", // gorgonAbove
         "l2": "η"
     },
     {
@@ -53,7 +53,7 @@ neumes.push(
         "n": "\uE000", // ison
         "l": "με",
         "n2": "\uE021", // apostrofos
-        "cm2": "]",
+        "c2": "\uE0F0", // gorgonAbove
         "l2": "ε"
     },
     {
@@ -81,12 +81,12 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE084", // oligonIsonKentimata
-        "c": "p",
+        "c": "\uE0F0", // gorgonAbove
         "l": "Πα"
     },
     {
         "n": "\uE084", // oligonIsonKentimata
-        "c": "p",
+        "c": "\uE0F0", // gorgonAbove
         "l": "α"
     },
     {
@@ -142,13 +142,13 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE021\uE023", // apostrofos, yporroi
         "np": "\uE0D0", // klasmaAbove
-        "c": "{",
+        "c": "\uE0F0", // gorgonAbove
         "l": "νι"
     },
     {
         "qr": "b",
         "n": "\uE001", // oligon
-        "c": "[",
+        "c": "\uE0F0", // gorgonAbove
         "l": "ι"
     },
     {
@@ -232,16 +232,16 @@ neumes.push(
         "n": "\uE021", // apostrofos
         "l": "ε",
         "n2": "\uE021", // apostrofos
-        "cm2": "]",
+        "c2": "\uE0F0", // gorgonAbove
         "l2": "ε"
     },
     {
-        "n": " 1`5",
+        "n": "\uE084", // oligonIsonKentimata
         "l": " γον"
     },
     {
         "n": "\uE088", // oligonApostrofosKentimata
-        "c": "p",
+        "c": "\uE0F0", // gorgonAbove
         "l": "τε"
     },
     {
@@ -263,7 +263,7 @@ neumes.push(
         "n": "\uE021", // apostrofos
         "l": "α",
         "n2": "\uE021", // apostrofos
-        "cm2": "]",
+        "c2": "\uE0F0", // gorgonAbove
         "l2": " αυ"
     },
     {
@@ -294,7 +294,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE083", // oligonKentimataAbove
-        "c": "o",
+        "c": "\uE0F0", // gorgonAbove
         "fu": "y",
         "l": "που"
     },
@@ -392,13 +392,13 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE021\uE023", // apostrofos, yporroi
         "np": "\uE0D0", // klasmaAbove
-        "c": "{",
+        "c": "\uE0F0", // gorgonAbove
         "l": "Πα"
     },
     {
         "qr": "b",
         "n": "\uE001", // oligon
-        "c": "[",
+        "c": "\uE0F0", // gorgonAbove
         "l": "α"
     },
     {
@@ -430,7 +430,7 @@ neumes.push(
     },
     {
         "n": "\uE083", // oligonKentimataAbove
-        "c": "o",
+        "c": "\uE0F0", // gorgonAbove
         "l": "πε"
     },
     {
@@ -447,7 +447,7 @@ neumes.push(
         "n": "\uE021", // apostrofos
         "l": "λε",
         "n2": "\uE021", // apostrofos
-        "cm2": "]",
+        "c2": "\uE0F0", // gorgonAbove
         "l2": "ε"
     },
     {
@@ -457,7 +457,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE083", // oligonKentimataAbove
-        "c": "o",
+        "c": "\uE0F0", // gorgonAbove
         "l": "α"
     },
     {
@@ -536,12 +536,12 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE084", // oligonIsonKentimata
-        "c": "p",
+        "c": "\uE0F0", // gorgonAbove
         "l": "κω"
     },
     {
         "n": "\uE084", // oligonIsonKentimata
-        "c": "p",
+        "c": "\uE0F0", // gorgonAbove
         "l": "ω"
     },
     {
@@ -577,8 +577,8 @@ neumes.push(
     },
     { "n": "\\" }, // DIASTOLE
     {
-        "n": " 1`5",
-        "c": "P",
+        "n": "\uE084", // oligonIsonKentimata
+        "c": "\uE0F3", // gorgonDottedRight
         "l": " α"
     },
     {
@@ -587,7 +587,7 @@ neumes.push(
     },
     {
         "n": "\uE08A", // oligonElafronKentimata
-        "c": "P",
+        "c": "\uE0F3", // gorgonDottedRight
         "l": "θρω"
     },
     {
@@ -595,7 +595,7 @@ neumes.push(
         "n": "\uE000", // ison
         "l": "ω",
         "n2": "\uE021", // apostrofos
-        "cm2": "]",
+        "c2": "\uE0F0", // gorgonAbove
         "l2": "ω"
     },
     {
@@ -629,8 +629,8 @@ neumes.push(
         "l": "υ"
     },
     {
-        "n": "@`5",
-        "c": "p",
+        "n": "\uE08C", // oligonElafronApostrofosKentimata
+        "c": "\uE0F0", // gorgonAbove
         "l": "δα"
     },
     {
@@ -775,7 +775,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE088", // oligonApostrofosKentimata
-        "c": "p",
+        "c": "\uE0F0", // gorgonAbove
         "l": "ει"
     },
     {
@@ -790,7 +790,7 @@ neumes.push(
     {
         "qr": "b",
         "n": "\uE001", // oligon
-        "c": "[",
+        "c": "\uE0F0", // gorgonAbove
         "l": "α"
     },
     {
@@ -838,7 +838,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE084", // oligonIsonKentimata
-        "c": "P",
+        "c": "\uE0F3", // gorgonDottedRight
         "l": "λε"
     },
     {
@@ -846,7 +846,7 @@ neumes.push(
         "n": "\uE000", // ison
         "l": "ε",
         "n2": "\uE021", // apostrofos
-        "cm2": "]",
+        "c2": "\uE0F0", // gorgonAbove
         "l2": "ε"
     },
     {
@@ -858,12 +858,13 @@ neumes.push(
     { "m": "sd" },
     {
         "n": "\uE026", // elafronApostrofos
-        "c": "[",
+        "c": "\uE0F0", // gorgonAbove
         "l": "προς"
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "aQ'",
+        "n": "\uE004", // oligonKentimaAbove
+        "np": "\uE0D1", // klasmaBelow
         "i": "Δ",
         "l": "σε"
     },
@@ -876,7 +877,7 @@ neumes.push(
     },
     {
         "n": "\uE083", // oligonKentimataAbove
-        "c": "o",
+        "c": "\uE0F0", // gorgonAbove
         "l": "ω"
     },
     {
@@ -886,7 +887,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE088", // oligonApostrofosKentimata
-        "c": "p",
+        "c": "\uE0F0", // gorgonAbove
         "fu": "Y",
         "l": "το"
     },
@@ -953,13 +954,13 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE021\uE023", // apostrofos, yporroi
         "np": "\uE0D0", // klasmaAbove
-        "c": "{",
+        "c": "\uE0F0", // gorgonAbove
         "l": "τω"
     },
     {
         "qr": "b",
         "n": "\uE001", // oligon
-        "c": "[",
+        "c": "\uE0F0", // gorgonAbove
         "l": "ω"
     },
     {
