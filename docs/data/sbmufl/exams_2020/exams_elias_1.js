@@ -280,10 +280,12 @@ neumes.push(
     },
     {
         "n": "\uE021", // apostrofos
+        "np": "\uE0D0", // klasmaAbove
         "l": "ρι"
     },
     {
         "n": "\uE021", // apostrofos
+        "np": "\uE0D0", // klasmaAbove
         "fma": "%",
         "i": "Δ",
         "l": "ε"
@@ -707,6 +709,7 @@ neumes.push(
     },
     {
         "n": "\uE021", // apostrofos
+        "np": "\uE0D0", // klasmaAbove
         "l": "σα "
     },
     {

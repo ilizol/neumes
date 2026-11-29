@@ -41,6 +41,7 @@ neumes.push(
     { "b": "0" }, // BREATH
     {
         "n": "\uE021", // apostrofos
+        "np": "\uE0D0", // klasmaAbove
         "l": "η"
     },
     {
@@ -283,10 +284,12 @@ neumes.push(
     },
     {
         "n": "\uE021", // apostrofos
+        "np": "\uE0D0", // klasmaAbove
         "l": "ρι"
     },
     {
         "n": "\uE021", // apostrofos
+        "np": "\uE0D0", // klasmaAbove
         "i": "Δ",
         "l": "ε"
     },
@@ -437,6 +440,7 @@ neumes.push(
     },
     {
         "n": "\uE021", // apostrofos
+        "np": "\uE0D0", // klasmaAbove
         "l": " λεν"
     },
     { "br": "wd" }, // WORD BREAK
@@ -691,6 +695,7 @@ neumes.push(
     },
     {
         "n": "\uE021", // apostrofos
+        "np": "\uE0D0", // klasmaAbove
         "l": "σα "
     },
     {
