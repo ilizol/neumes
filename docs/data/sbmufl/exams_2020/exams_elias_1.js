@@ -972,13 +972,13 @@ neumes.push(
     },
     { "n": "\\" }, // DIASTOLE
     {
-        "n": "s,",
+        "n": "\uE000", // ison
+        "np": "\uE0D3", // dipli
         "r": "4",
         "l": " μου"
     },
     {
-        "v": "\uE0A0", // vareia
-        "n": "X", // PAUSE
+        "n": "\uE0E0", // leimma1
         //###### MARTYRIA ######
         "m": "ap"
     }
