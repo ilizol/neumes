@@ -44,7 +44,7 @@ neumes.push(
         "l": "η"
     },
     {
-        "v": "x",
+        "v": "\uE0A0", // vareia
         "n": "\uE021", // apostrofos
         "l": "με",
         "n2": "d",
@@ -80,7 +80,7 @@ neumes.push(
         "l": "Πα"
     },
     {
-        "v": "x",
+        "v": "\uE0A0", // vareia
         "n": "\uE000", // ison
         "l": "α",
         "n2": "d",
@@ -145,7 +145,7 @@ neumes.push(
         "l": "θα"
     },
     {
-        "v": "x",
+        "v": "\uE0A0", // vareia
         "n": "Dh",
         "c": "{",
         "l": "νι"
@@ -215,7 +215,7 @@ neumes.push(
     },
     // { "br": "wd" }, // WORD BREAK
     {
-        "v": "x",
+        "v": "\uE0A0", // vareia
         "n": "\uE021", // apostrofos
         "l": "α",
         "n2": "d",
@@ -308,7 +308,7 @@ neumes.push(
         "l": "ε"
     },
     {
-        "v": "x",
+        "v": "\uE0A0", // vareia
         "n": "sd",
         "l": "λεις"
     },
@@ -378,7 +378,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "v": "x",
+        "v": "\uE0A0", // vareia
         "n": "Dh",
         "c": "{",
         "l": "Πα"
@@ -563,7 +563,7 @@ neumes.push(
         "l": "θρω"
     },
     {
-        "v": "x",
+        "v": "\uE0A0", // vareia
         "n": "\uE000", // ison
         "l": "ω",
         "n2": "d",
@@ -913,7 +913,7 @@ neumes.push(
         "l": "θη"
     },
     {
-        "v": "x",
+        "v": "\uE0A0", // vareia
         "n": "Dh",
         "c": "{",
         "l": "τω"
@@ -935,7 +935,7 @@ neumes.push(
         "l": " μου"
     },
     {
-        "v": "x",
+        "v": "\uE0A0", // vareia
         "n": "X", // PAUSE
         //###### MARTYRIA ######
         "m": "ap"
