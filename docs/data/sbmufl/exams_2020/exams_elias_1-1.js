@@ -252,7 +252,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "nb": "d",
-        "n": "j",
+        "n": "\uE024", // elafron
         "l": "α"
     },
     {
@@ -522,7 +522,8 @@ neumes.push(
         "l": "ω"
     },
     {
-        "n": "j;",
+        "n": "\uE024", // elafron
+        "np": "\uE0D0", // klasmaAbove
         "l": "μην",
         //###### MARTYRIA ######
         "m": "sd"
@@ -619,7 +620,7 @@ neumes.push(
         "l": "βα"
     },
     {
-        "n": "j",
+        "n": "\uE024", // elafron
         "l": "α"
     },
     { "n": "\\" }, // DIASTOLE
@@ -753,7 +754,7 @@ neumes.push(
     },
     {
         "nb": "d",
-        "n": "j",
+        "n": "\uE024", // elafron
         "l": "πα"
     },
     {
@@ -816,14 +817,15 @@ neumes.push(
     },
     {
         "nb": "\\", // DIASTOLE
-        "n": "j;",
+        "n": "\uE024", // elafron
+        "np": "\uE0D0", // klasmaAbove
         "r": "3",
         "l": "γει",
         //###### MARTYRIA ######
         "m": "sd"
     },
     {
-        "n": "J",
+        "n": "\uE026", // elafronApostrofos
         "l": "προς"
     },
     { "n": "\\" }, // DIASTOLE

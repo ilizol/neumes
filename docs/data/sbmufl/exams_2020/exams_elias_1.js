@@ -90,7 +90,8 @@ neumes.push(
         "l": "α"
     },
     {
-        "n": "j;",
+        "n": "\uE024", // elafron
+        "np": "\uE0D0", // klasmaAbove
         "l": "σχα"
     },
     { "br": "wd" }, // WORD BREAK
@@ -246,7 +247,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "nb": "d",
-        "n": "j",
+        "n": "\uE024", // elafron
         "l": "α"
     },
     {
@@ -535,7 +536,8 @@ neumes.push(
         "l": "ω"
     },
     {
-        "n": "j;",
+        "n": "\uE024", // elafron
+        "np": "\uE0D0", // klasmaAbove
         "l": "μην",
         //###### MARTYRIA ######
         "m": "sd"
@@ -772,7 +774,7 @@ neumes.push(
     },
     {
         "nb": "d",
-        "n": "j",
+        "n": "\uE024", // elafron
         "l": "πα"
     },
     {
@@ -843,7 +845,7 @@ neumes.push(
     //###### MARTYRIA ######
     { "m": "sd" },
     {
-        "n": "J",
+        "n": "\uE026", // elafronApostrofos
         "c": "[",
         "l": "προς"
     },
