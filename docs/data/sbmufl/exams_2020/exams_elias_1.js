@@ -36,7 +36,7 @@ neumes.push(
     {
         "qu": "z",
         "n": "\uE001", // oligon
-        "nm": ";",
+        "np": "\uE0D0", // klasmaAbove
         "l": "εξ"
     },
     { "b": "0" }, // BREATH
@@ -218,7 +218,7 @@ neumes.push(
     },
     {
         "n": "\uE001", // oligon
-        "nm": ";",
+        "np": "\uE0D0", // klasmaAbove
         "l": "του"
     },
     { "br": "wd" }, // WORD BREAK
@@ -461,7 +461,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "\uE001", // oligon
-        "nm": ";",
+        "np": "\uE0D0", // klasmaAbove
         "r": "3",
         "l": "τους",
         //###### MARTYRIA ######
@@ -620,7 +620,7 @@ neumes.push(
     { "n": "\\" }, // DIASTOLE
     {
         "n": "\uE001", // oligon
-        "nm": ";",
+        "np": "\uE0D0", // klasmaAbove
         "l": "υ"
     },
     {
@@ -643,7 +643,7 @@ neumes.push(
     },
     {
         "n": "\uE001", // oligon
-        "nm": ";",
+        "np": "\uE0D0", // klasmaAbove
         "fu": "Η",
         "l": "στα"
     },
@@ -672,7 +672,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "\uE001", // oligon
-        "nm": ";",
+        "np": "\uE0D0", // klasmaAbove
         "r": "3",
         "l": "τα",
         //###### MARTYRIA ######
@@ -725,7 +725,7 @@ neumes.push(
     {
         "nb": "\\", // DIASTOLE
         "n": "\uE001", // oligon
-        "nm": ";",
+        "np": "\uE0D0", // klasmaAbove
         "r": "3",
         "l": "τω",
         //###### MARTYRIA ######
@@ -809,7 +809,7 @@ neumes.push(
     },
     {
         "n": "\uE001", // oligon
-        "nm": ";",
+        "np": "\uE0D0", // klasmaAbove
         "l": "δα"
     },
     {
@@ -864,7 +864,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE001", // oligon
-        "nm": ";",
+        "np": "\uE0D0", // klasmaAbove
         "fu": "Η",
         "l": "ποι"
     },
