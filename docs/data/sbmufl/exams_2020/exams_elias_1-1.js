@@ -256,7 +256,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "nb": "d",
+        "nb": "\uE021", // apostrofos
         "n": "\uE024", // elafron
         "l": "α"
     },
@@ -318,7 +318,7 @@ neumes.push(
     },
     {
         "v": "\uE0A0", // vareia
-        "n": "sd",
+        "n": "\uE000\uE021", // ison, apostrofos
         "l": "λεις"
     },
     { "b": "0" }, // BREATH
@@ -767,7 +767,7 @@ neumes.push(
         "l": "ει"
     },
     {
-        "nb": "d",
+        "nb": "\uE021", // apostrofos
         "n": "\uE024", // elafron
         "l": "πα"
     },

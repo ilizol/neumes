@@ -250,7 +250,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "nb": "d",
+        "nb": "\uE021", // apostrofos
         "n": "\uE024", // elafron
         "l": "α"
     },
@@ -784,7 +784,7 @@ neumes.push(
         "l": "ει"
     },
     {
-        "nb": "d",
+        "nb": "\uE021", // apostrofos
         "n": "\uE024", // elafron
         "l": "πα"
     },
