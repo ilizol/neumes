@@ -277,7 +277,8 @@ neumes.push(
     },
     {
         "qu": "z",
-        "n": "Ea;",
+        "n": "\uE006", // oligonYpsiliLeft
+        "np": "\uE0D0", // klasmaAbove
         "l": "Κυ"
     },
     {
