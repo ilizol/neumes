@@ -147,8 +147,8 @@ neumes.push(
         "lm": "νι"
     },
     {
-        "qr": "b",
         "n": "\uE001", // oligon
+        "q": "\uE0A2", // antikenoma
         "c": "\uE0F0", // gorgonAbove
         "l": "ι"
     },
@@ -398,8 +398,8 @@ neumes.push(
         "lm": "Πα"
     },
     {
-        "qr": "b",
         "n": "\uE001", // oligon
+        "q": "\uE0A2", // antikenoma
         "c": "\uE0F0", // gorgonAbove
         "l": "α"
     },
@@ -790,8 +790,8 @@ neumes.push(
         "l": "πα"
     },
     {
-        "qr": "b",
         "n": "\uE001", // oligon
+        "q": "\uE0A2", // antikenoma
         "c": "\uE0F0", // gorgonAbove
         "l": "α"
     },
@@ -961,8 +961,8 @@ neumes.push(
         "lm": "τω"
     },
     {
-        "qr": "b",
         "n": "\uE001", // oligon
+        "q": "\uE0A2", // antikenoma
         "c": "\uE0F0", // gorgonAbove
         "l": "ω"
     },
