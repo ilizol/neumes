@@ -75,7 +75,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "1`5",
+        "n": "\uE084", // oligonIsonKentimata
         "c": "p",
         "l": "Πα"
     },
@@ -101,7 +101,7 @@ neumes.push(
         "l": "θεν"
     },
     {
-        "n": "1`5",
+        "n": "\uE084", // oligonIsonKentimata
         "c": "p",
         "l": "Ι"
     },
@@ -512,12 +512,12 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "1`5",
+        "n": "\uE084", // oligonIsonKentimata
         "c": "p",
         "l": "κω"
     },
     {
-        "n": "1`5",
+        "n": "\uE084", // oligonIsonKentimata
         "c": "p",
         "l": "ω"
     },
@@ -788,7 +788,7 @@ neumes.push(
     },
     {
         "qru": "z",
-        "n": "1`5",
+        "n": "\uE084", // oligonIsonKentimata
         "l": "σκα"
     },
     {
@@ -805,12 +805,12 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "1`5",
+        "n": "\uE084", // oligonIsonKentimata
         "c": "p",
         "l": "λε"
     },
     {
-        "n": "1`5",
+        "n": "\uE084", // oligonIsonKentimata
         "c": "p",
         "l": "ε"
     },
