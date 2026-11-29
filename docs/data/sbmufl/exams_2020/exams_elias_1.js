@@ -34,9 +34,9 @@ neumes.push(
     },
     { "n": "\\" }, // DIASTOLE
     {
-        "qu": "z",
         "n": "\uE001", // oligon
         "np": "\uE0D0", // klasmaAbove
+        "q": "\uE0A1", // psifiston
         "l": "εξ"
     },
     { "b": "0" }, // BREATH
@@ -61,8 +61,8 @@ neumes.push(
         "l": "ε"
     },
     {
-        "qu": "z",
         "n": "\uE083", // oligonKentimataAbove
+        "q": "\uE0A1", // psifiston
         "l": "ρω"
     },
     {
@@ -274,9 +274,9 @@ neumes.push(
         "m": "ap"
     },
     {
-        "qu": "z",
         "n": "\uE006", // oligonYpsiliLeft
         "np": "\uE0D0", // klasmaAbove
+        "q": "\uE0A1", // psifiston
         "l": "Κυ"
     },
     {
@@ -305,8 +305,8 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "qu": "z",
         "n": "\uE083", // oligonKentimataAbove
+        "q": "\uE0A1", // psifiston
         "l": "θε"
     },
     {
@@ -515,8 +515,8 @@ neumes.push(
         "l": "ε"
     },
     {
-        "qu": "z",
         "n": "\uE088", // oligonApostrofosKentimata
+        "q": "\uE0A1", // psifiston
         "l": "να"
     },
     {
@@ -653,8 +653,8 @@ neumes.push(
         "l": "στα"
     },
     {
-        "qu": "z",
         "n": "\uE083", // oligonKentimataAbove
+        "q": "\uE0A1", // psifiston
         "l": "α"
     },
     {
@@ -897,8 +897,8 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "qu": "z",
         "n": "\uE083", // oligonKentimataAbove
+        "q": "\uE0A1", // psifiston
         "l": "Πα"
     },
     {
