@@ -119,7 +119,7 @@ neumes.push(
         "l": "σου"
     },
     {
-        "n": "ΦΓ",
+        "n": "\uE082", // oligonKentimataBelow
         "l": " ους"
     },
     { "b": "0" }, // BREATH
@@ -250,7 +250,7 @@ neumes.push(
         "l": "α"
     },
     {
-        "n": "ΦΓ",
+        "n": "\uE082", // oligonKentimataBelow
         "c": "y",
         "l": "α"
     },
@@ -356,7 +356,7 @@ neumes.push(
         "l": "  σοι"
     },
     {
-        "n": "ΦΓ",
+        "n": "\uE082", // oligonKentimataBelow
         "l": " οι"
     },
     { "br": "wd" }, // WORD BREAK
@@ -916,7 +916,7 @@ neumes.push(
         "l": "τα"
     },
     {
-        "n": "ΦΓ",
+        "n": "\uE082", // oligonKentimataBelow
         "l": "α"
     },
     { "br": "wd" }, // WORD BREAK
