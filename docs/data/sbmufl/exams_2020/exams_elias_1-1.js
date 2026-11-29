@@ -506,8 +506,7 @@ neumes.push(
     },
     {
         "qu": "z",
-        "n": "a5",
-        "nm": "3",
+        "n": "\uE088", // oligonApostrofosKentimata
         "l": "να"
     },
     {
