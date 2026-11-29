@@ -57,7 +57,7 @@ neumes.push(
     },
     {
         "qu": "z",
-        "n": "aG",
+        "n": "\uE083", // oligonKentimataAbove
         "l": "ρω"
     },
     {
@@ -295,7 +295,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "qu": "z",
-        "n": "aG",
+        "n": "\uE083", // oligonKentimataAbove
         "l": "θε"
     },
     {
@@ -416,7 +416,7 @@ neumes.push(
         "l": "α"
     },
     {
-        "n": "aG",
+        "n": "\uE083", // oligonKentimataAbove
         "c": "o",
         "l": "πε"
     },
@@ -434,7 +434,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "aG",
+        "n": "\uE083", // oligonKentimataAbove
         "c": "o",
         "l": "α"
     },
@@ -615,7 +615,7 @@ neumes.push(
     },
     { "b": "0" }, // BREATH
     {
-        "n": "aG",
+        "n": "\uE083", // oligonKentimataAbove
         "l": "βα"
     },
     {
@@ -631,7 +631,7 @@ neumes.push(
     },
     {
         "qu": "z",
-        "n": "aG",
+        "n": "\uE083", // oligonKentimataAbove
         "l": "α"
     },
     {
@@ -839,7 +839,7 @@ neumes.push(
         "l": "ποι"
     },
     {
-        "n": "aG",
+        "n": "\uE083", // oligonKentimataAbove
         "c": "o",
         "l": "ω"
     },
@@ -862,7 +862,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "qu": "z",
-        "n": "aG",
+        "n": "\uE083", // oligonKentimataAbove
         "l": "Πα"
     },
     {
