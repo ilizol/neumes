@@ -44,7 +44,7 @@ neumes.push(
         "q": "n",
         "n": "\uE021", // apostrofos
         "l": "η",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": "η"
     },
@@ -52,7 +52,7 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE000", // ison
         "l": "με",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": "ε"
     },
@@ -210,7 +210,7 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE021", // apostrofos
         "l": "α",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "l2": " αυ"
     },
     {
@@ -226,7 +226,7 @@ neumes.push(
     {
         "n": "\uE021", // apostrofos
         "l": "ε",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": "ε"
     },
@@ -257,7 +257,7 @@ neumes.push(
     {
         "n": "\uE021", // apostrofos
         "l": "α",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": " αυ"
     },
@@ -435,7 +435,7 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE021", // apostrofos
         "l": "λε",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": "ε"
     },
@@ -583,7 +583,7 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE000", // ison
         "l": "ω",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": "ω"
     },
@@ -832,7 +832,7 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE000", // ison
         "l": "ε",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": "ε"
     },

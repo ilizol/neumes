@@ -47,7 +47,7 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE021", // apostrofos
         "l": "με",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": "ε"
     },
@@ -83,7 +83,7 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE000", // ison
         "l": "α",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": "α"
     },
@@ -218,7 +218,7 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE021", // apostrofos
         "l": "α",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "l2": " αυ"
     },
     {
@@ -566,7 +566,7 @@ neumes.push(
         "v": "\uE0A0", // vareia
         "n": "\uE000", // ison
         "l": "ω",
-        "n2": "d",
+        "n2": "\uE021", // apostrofos
         "cm2": "]",
         "l2": "ω"
     },
