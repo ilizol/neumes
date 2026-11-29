@@ -141,7 +141,7 @@ neumes.push(
         "l": "η"
     },
     {
-        "n": "Φ35",
+        "n": "\uE088", // oligonApostrofosKentimata
         "l": "θα"
     },
     {
@@ -237,11 +237,11 @@ neumes.push(
         "l": "ε"
     },
     {
-        "n": "Φ35",
+        "n": "\uE088", // oligonApostrofosKentimata
         "l": "γον"
     },
     {
-        "n": "Φ35",
+        "n": "\uE088", // oligonApostrofosKentimata
         "c": "p",
         "l": "τε"
     },
@@ -373,7 +373,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "Φ35",
+        "n": "\uE088", // oligonApostrofosKentimata
         "l": "το"
     },
     { "br": "wd" }, // WORD BREAK
@@ -738,12 +738,12 @@ neumes.push(
         "l": "ο"
     },
     {
-        "n": "Φ35",
+        "n": "\uE088", // oligonApostrofosKentimata
         "l": "τη"
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "Φ35",
+        "n": "\uE088", // oligonApostrofosKentimata
         "c": "p",
         "l": "ει"
     },
@@ -849,7 +849,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "Φ35",
+        "n": "\uE088", // oligonApostrofosKentimata
         "c": "p",
         "fu": "Y",
         "l": "το"
@@ -909,7 +909,7 @@ neumes.push(
         "l": "α"
     },
     {
-        "n": "Φ35",
+        "n": "\uE088", // oligonApostrofosKentimata
         "l": "θη"
     },
     {
