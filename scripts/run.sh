@@ -3,8 +3,8 @@
 # curl -fsSL https://deno.land/install.sh | sh
 
 #TODO change this for debug
-# DEBUG=1
-DEBUG=0
+DEBUG=1
+# DEBUG=0
 
 PROJECT_BASE="$HOME/Projects/neumes"
 FONT_TTF_BASE="${PROJECT_BASE}/docs/fonts"
@@ -87,12 +87,16 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/doxastikon_holy_cross_elevation/doxastikon_holy_cross_elevation_1.html"
 
     # exams_2020
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2020" \
+    #     "${HTML_BASE}/exams_2020/exams_2020_1.html"
     "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2020" \
-        "${HTML_BASE}/exams_2020/exams_2020_1.html"
+        "${HTML_BASE}/exams_2020/exams_2020_2.html"
 
     # exams_2022
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2022" \
-        "${HTML_BASE}/exams_2022/exams_2022_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2022" \
+    #     "${HTML_BASE}/exams_2022/exams_2022_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2022" \
+    #     "${HTML_BASE}/exams_2022/exams_2022_2.html"
 
     # # idiomela_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/idiomela_holy_cross_elevation" \
