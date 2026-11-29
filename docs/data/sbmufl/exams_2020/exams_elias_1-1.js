@@ -93,7 +93,7 @@ neumes.push(
     },
     { "br": "wd" }, // WORD BREAK
     {
-        "n": "f",
+        "n": "\uE041", // petasti
         "l": "ηλ"
     },
     {
@@ -177,7 +177,7 @@ neumes.push(
     },
     { "n": "\\" }, // DIASTOLE
     {
-        "n": "f",
+        "n": "\uE041", // petasti
         "r": "3",
         "l": "σηλ"
     },
@@ -322,7 +322,7 @@ neumes.push(
         "l": "τοι"
     },
     {
-        "n": "f",
+        "n": "\uE041", // petasti
         "l": "μα"
     },
     {
@@ -407,7 +407,7 @@ neumes.push(
     },
     { "n": "\\" }, // DIASTOLE
     {
-        "n": "f",
+        "n": "\uE041", // petasti
         "l": "δε"
     },
     { "br": "wd" }, // WORD BREAK
@@ -457,7 +457,7 @@ neumes.push(
     },
     { "n": "\\" }, // DIASTOLE
     {
-        "n": "f",
+        "n": "\uE041", // petasti
         "l": "πελ"
     },
     {
@@ -539,7 +539,7 @@ neumes.push(
     },
     { "n": "\\" }, // DIASTOLE
     {
-        "n": "f",
+        "n": "\uE041", // petasti
         "r": "3",
         "l": "ρη"
     },
@@ -584,7 +584,7 @@ neumes.push(
     },
     { "n": "\\" }, // DIASTOLE
     {
-        "n": "f",
+        "n": "\uE041", // petasti
         "r": "3",
         "ir": "Δ",
         "l": "ρα"
