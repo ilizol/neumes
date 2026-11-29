@@ -148,9 +148,10 @@ neumes.push(
     },
     {
         "v": "\uE0A0", // vareia
-        "n": "\uE021\uE023", // apostrofos, yporroi
+        "n": "\uE021", // apostrofos
         "np": "\uE0D0", // klasmaAbove
-        "c": "\uE0F0", // gorgonAbove
+        "n2": "\uE023", // yporroi
+        "c2": "\uE0F0", // gorgonAbove
         "l": "νι"
     },
     {
@@ -388,9 +389,10 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "v": "\uE0A0", // vareia
-        "n": "\uE021\uE023", // apostrofos, yporroi
+        "n": "\uE021", // apostrofos
         "np": "\uE0D0", // klasmaAbove
-        "c": "\uE0F0", // gorgonAbove
+        "n2": "\uE023", // yporroi
+        "c2": "\uE0F0", // gorgonAbove
         "l": "Πα"
     },
     {
@@ -932,9 +934,10 @@ neumes.push(
     },
     {
         "v": "\uE0A0", // vareia
-        "n": "\uE021\uE023", // apostrofos, yporroi
+        "n": "\uE021", // apostrofos
         "np": "\uE0D0", // klasmaAbove
-        "c": "\uE0F0", // gorgonAbove
+        "n2": "\uE023", // yporroi
+        "c2": "\uE0F0", // gorgonAbove
         "l": "τω"
     },
     {
