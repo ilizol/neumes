@@ -587,7 +587,7 @@ neumes.push(
         "l": "αν"
     },
     {
-        "n": "2`5",
+        "n": "\uE08A", // oligonElafronKentimata
         "c": "P",
         "l": "θρω"
     },
