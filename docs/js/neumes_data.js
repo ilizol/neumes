@@ -30,7 +30,7 @@ neumes.push(
     { "m": "qk." },
     //###### MARTYRIA RIGHT #####
     { "mr": "qk." },
-    //###### MARTYRIA CHRONOU
+    //###### MARTYRIA CHRONOU ######
     { "m": "-9" },
     { "m": "-0" },
 
