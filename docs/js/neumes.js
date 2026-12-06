@@ -647,6 +647,20 @@ neumes.forEach(function (ng, i)
         var wsWidth = doc.getTextWidth(" ");
         ngWidth += wsWidth;
     }
+    //### WORD BREAK 2 ###
+    if (ng.br == 'wd2')
+    {
+        setFont('lyrics');
+        var ws2Width = doc.getTextWidth("  ");
+        ngWidth += ws2Width;
+    }
+    //### WORD BREAK 3 ###
+    if (ng.br == 'wd3')
+    {
+        setFont('lyrics');
+        var ws3Width = doc.getTextWidth("   ");
+        ngWidth += ws3Width;
+    }
     //### ISON ###
     if (ng.i && iFS && iPar)
     {
@@ -1258,6 +1272,50 @@ neumes.forEach(function (ng, i)
         else
         {
             ngWidth -= wsWidth;
+        }
+    }
+    //### WORD BREAK 2 ###
+    if (ng.br == 'wd2')
+    {
+        //TODO check this
+        if (
+            ngX > startX &&
+            ngX + ws2Width < pageWidth - startX
+        )
+        {
+            texts.push({
+                f: 'lyrics',
+                x: ngX,
+                y: ngY,
+                t: '  '
+            });
+            //ngWidth += ws2Width;
+        }
+        else
+        {
+            ngWidth -= ws2Width;
+        }
+    }
+    //### WORD BREAK 3 ###
+    if (ng.br == 'wd3')
+    {
+        //TODO check this
+        if (
+            ngX > startX &&
+            ngX + ws3Width < pageWidth - startX
+        )
+        {
+            texts.push({
+                f: 'lyrics',
+                x: ngX,
+                y: ngY,
+                t: '   '
+            });
+            //ngWidth += ws3Width;
+        }
+        else
+        {
+            ngWidth -= ws3Width;
         }
     }
     //### NEUMES TITLE ###

@@ -3,8 +3,8 @@
 # curl -fsSL https://deno.land/install.sh | sh
 
 #TODO change this for debug
-DEBUG=1
-# DEBUG=0
+# DEBUG=1
+DEBUG=0
 
 PROJECT_BASE="$HOME/Projects/neumes"
 FONT_TTF_BASE="${PROJECT_BASE}/docs/fonts"
@@ -82,6 +82,10 @@ if [[ "$DEBUG" == "1" ]]; then
     ################################################################
     # TODO change this for debug
 
+    # apolytikion_saint_nicholas
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_saint_nicholas" \
+    #     "${HTML_BASE}/apolytikion_saint_nicholas/apolytikion_saint_nicholas_1.html"
+
     # # doxastikon_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/doxastikon_holy_cross_elevation" \
     #     "${HTML_BASE}/doxastikon_holy_cross_elevation/doxastikon_holy_cross_elevation_1.html"
@@ -123,14 +127,17 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/test_mode_key/test_mode_key_1.html"
     ################################################################
 else
+    # apolytikion_saint_nicholas
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_nicholas"
+
     # # doxastikon_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="doxastikon_holy_cross_elevation"
 
     # # exams_2020
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="exams_2020"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="exams_2020"
 
     # # exams_2022
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="exams_2022"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="exams_2022"
 
     # # idiomela_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="idiomela_holy_cross_elevation"
