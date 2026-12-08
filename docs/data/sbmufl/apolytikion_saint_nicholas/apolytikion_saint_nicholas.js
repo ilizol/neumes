@@ -234,12 +234,12 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE000", // ison
-        "l": "εκ"
+        "l": "ε"
     },
     {
         "n": "\uE001", // oligon
         "q": "\uE0A1", // psifiston
-        "l": "τη"
+        "l": "κτη"
     },
     {
         "n": "\uE021", // apostrofos
@@ -281,7 +281,6 @@ neumes.push(
         "n": "\uE021", // apostrofos
         "l": "ψη"
     },
-    { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE001", // oligon
         "np": "\uE0D0", // klasmaAbove
@@ -379,11 +378,11 @@ neumes.push(
     },
     {
         "n": "\uE002", // oligonKentimaMiddle
-        "l": "πρεσ"
+        "l": "πρε"
     },
     {
         "n": "\uE000", // ison
-        "l": "βευ"
+        "l": "σβευ"
     },
     {
         "n": "\uE021", // apostrofos
