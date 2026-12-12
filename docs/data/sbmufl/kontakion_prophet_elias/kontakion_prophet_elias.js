@@ -233,8 +233,8 @@ neumes.push(
     },
     {
         "n": "\uE022", // apostrofosSyndesmos
-        "l": "ε",
-        "c": "\uE0F0" // gorgonAbove
+        "c": "\uE0F0", // gorgonAbove
+        "l": "ε"
     },
     {
         "n": "\uE084", // oligonIsonKentimata

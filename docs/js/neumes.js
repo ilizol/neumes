@@ -2795,6 +2795,7 @@ neumes.forEach(function (ng, i)
     //### MARTYRIA NARROW ###
     if (ng.mn)
     {
+        var xOffset = mnWidth - mnWidth / 1.5;
         if (hasOpenTypeMarks)
         {
             //### SEQUENCE ###
@@ -2802,7 +2803,7 @@ neumes.forEach(function (ng, i)
             sequenceIndex++;
             sequences.push({
                 f: 'martyria',
-                x: currentX,
+                x: currentX - xOffset,
                 y: ngY + martyriaDistance,
                 t: ng.mn,
                 m: []
@@ -2810,7 +2811,6 @@ neumes.forEach(function (ng, i)
         }
         else
         {
-            var xOffset = mnWidth - mnWidth / 1.5;
             texts.push({
                 f: 'martyria',
                 x: currentX - xOffset,
