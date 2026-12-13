@@ -90,7 +90,6 @@ if [[ "$DEBUG" == "1" ]]; then
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_saint_spyridon" \
     #     "${HTML_BASE}/apolytikion_saint_spyridon/apolytikion_saint_spyridon_1.html"
 
-
     # # doxastikon_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/doxastikon_holy_cross_elevation" \
     #     "${HTML_BASE}/doxastikon_holy_cross_elevation/doxastikon_holy_cross_elevation_1.html"
@@ -98,8 +97,8 @@ if [[ "$DEBUG" == "1" ]]; then
     # exams_2020
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2020" \
     #     "${HTML_BASE}/exams_2020/exams_2020_1.html"
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2020" \
-        "${HTML_BASE}/exams_2020/exams_2020_2.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2020" \
+    #     "${HTML_BASE}/exams_2020/exams_2020_2.html"
 
     # exams_2022
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2022" \
@@ -119,6 +118,10 @@ if [[ "$DEBUG" == "1" ]]; then
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_prophet_elias" \
     #     "${HTML_BASE}/kontakion_prophet_elias/kontakion_prophet_elias_7.html"
 
+    # kontakion_saint_spyridon
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_saint_spyridon" \
+        "${HTML_BASE}/kontakion_saint_spyridon/kontakion_saint_spyridon_4.html"
+
     # # test_accidentals
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_accidentals" \
     #     "${HTML_BASE}/test_accidentals/test_accidentals_1.html"
@@ -136,7 +139,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_nicholas"
 
 	# apolytikion_saint_spyridon
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_spyridon"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_spyridon"
 
     # # doxastikon_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="doxastikon_holy_cross_elevation"
@@ -157,7 +160,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_john_theologian"
 
     # # kontakion_saint_spyridon
-    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_spyridon"
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_spyridon"
 
     # # test_accidentals
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_accidentals"
