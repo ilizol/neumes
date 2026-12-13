@@ -27,7 +27,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE000", // ison
-        "l": "συ"
+        "l": "Συ"
     },
     {
         "n": "\uE004", // oligonKentimaAbove
@@ -239,21 +239,21 @@ neumes.push(
         "n": "\uE001", // oligon
         "q": "\uE0A1", // psifiston
         "f": "\uE200", // yfesis2
-        "l": "συ"
+        "l": "σοι"
     },
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE021", // apostrofos
-        "l": "εν"
+        "l": "εκ"
     },
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE021", // apostrofos
-        "l": "τα"
+        "l": "τα "
     },
     {
         "n": "\uE021", // apostrofos
-        "l": " φω"
+        "l": " φου"
     },
     { "br": "wd" }, // WORD BREAK
     {
@@ -267,7 +267,7 @@ neumes.push(
     {
         "n": "\uE001", // oligon
         "np": "\uE0D0", // klasmaAbove
-        "l": "νεις",
+        "l": "νει",
         //###### MARTYRIA ######
         "m": "\uE13C", // martyriaNoteDi
         "mp": "\uE155" // martyriaDeltaDottedBelow
@@ -435,7 +435,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE001", // oligon
-        "l": "ι"
+        "l": "Ι"
     },
     {
         "n": "\uE041", // petasti
