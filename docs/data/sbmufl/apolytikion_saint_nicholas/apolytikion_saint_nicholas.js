@@ -326,8 +326,8 @@ neumes.push(
         "np": "\uE0D0", // klasmaAbove
         "l": "α",
         //###### MARTYRIA ######
-        "m": "\uE13A", // martyriaNoteVou
-        "mp": "\uE159" // martyriaSoftChromaticDiBelow
+        "mn": "\uE13A", // martyriaNoteVou
+        "mpn": "\uE159" // martyriaSoftChromaticDiBelow
     },
     {
         "n": "\uE005", // oligonYpsiliRight
@@ -373,8 +373,8 @@ neumes.push(
         "np": "\uE0D0", // klasmaAbove
         "l": "ε",
         //###### MARTYRIA ######
-        "m": "\uE13C", // martyriaNoteDi
-        "mp": "\uE159" // martyriaSoftChromaticDiBelow
+        "mn": "\uE13C", // martyriaNoteDi
+        "mpn": "\uE159" // martyriaSoftChromaticDiBelow
     },
     {
         "n": "\uE002", // oligonKentimaMiddle
