@@ -209,7 +209,7 @@ neumes.push(
         "l": "σο"
     },
     {
-        "n": "\uE000", // ison
+        "n": "\uE001", // oligon
         "np": "\uE0D0", // klasmaAbove
         "l": "φε",
         //###### MARTYRIA ######

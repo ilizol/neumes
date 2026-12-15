@@ -139,7 +139,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_nicholas"
 
 	# apolytikion_saint_spyridon
-    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_spyridon"
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_spyridon"
 
     # # doxastikon_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="doxastikon_holy_cross_elevation"
@@ -160,7 +160,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_john_theologian"
 
     # # kontakion_saint_spyridon
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_spyridon"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_spyridon"
 
     # # test_accidentals
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_accidentals"
