@@ -82,6 +82,10 @@ if [[ "$DEBUG" == "1" ]]; then
     ################################################################
     # TODO change this for debug
 
+    # apolytikion_prophet_daniel_and_three_servants
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_prophet_daniel_and_three_servants" \
+        "${HTML_BASE}/apolytikion_prophet_daniel_and_three_servants/apolytikion_prophet_daniel_and_three_servants_1.html"
+
     # apolytikion_saint_nicholas
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_saint_nicholas" \
     #     "${HTML_BASE}/apolytikion_saint_nicholas/apolytikion_saint_nicholas_1.html"
@@ -119,8 +123,8 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/kontakion_prophet_elias/kontakion_prophet_elias_7.html"
 
     # kontakion_saint_spyridon
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_saint_spyridon" \
-        "${HTML_BASE}/kontakion_saint_spyridon/kontakion_saint_spyridon_4.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_saint_spyridon" \
+    #     "${HTML_BASE}/kontakion_saint_spyridon/kontakion_saint_spyridon_4.html"
 
     # test_accidentals
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_accidentals" \
@@ -135,6 +139,9 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/test_mode_key/test_mode_key_1.html"
     ################################################################
 else
+    # apolytikion_prophet_daniel_and_three_servants
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_prophet_daniel_and_three_servants"
+
     # apolytikion_saint_nicholas
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_nicholas"
 
@@ -160,7 +167,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_john_theologian"
 
     # kontakion_saint_spyridon
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_spyridon"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_spyridon"
 
     # test_accidentals
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_accidentals"
