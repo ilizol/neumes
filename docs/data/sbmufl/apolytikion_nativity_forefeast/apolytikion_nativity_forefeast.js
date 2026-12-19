@@ -360,12 +360,12 @@ neumes.push(
     },
     {
         "n": "\uE021", // apostrofos
-        "l": "ον "
+        "l": "ον"
     },
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE021", // apostrofos
-        "l": "φυ  "
+        "l": "φυ "
     },
     {
         "n": "\uE021", // apostrofos
