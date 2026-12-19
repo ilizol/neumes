@@ -82,9 +82,13 @@ if [[ "$DEBUG" == "1" ]]; then
     ################################################################
     # TODO change this for debug
 
+    # apolytikion_nativity_forefeast
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_nativity_forefeast" \
+        "${HTML_BASE}/apolytikion_nativity_forefeast/apolytikion_nativity_forefeast_1.html"
+
     # apolytikion_prophet_daniel_and_three_servants
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_prophet_daniel_and_three_servants" \
-        "${HTML_BASE}/apolytikion_prophet_daniel_and_three_servants/apolytikion_prophet_daniel_and_three_servants_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_prophet_daniel_and_three_servants" \
+    #     "${HTML_BASE}/apolytikion_prophet_daniel_and_three_servants/apolytikion_prophet_daniel_and_three_servants_1.html"
 
     # apolytikion_saint_nicholas
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_saint_nicholas" \
@@ -139,8 +143,11 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/test_mode_key/test_mode_key_1.html"
     ################################################################
 else
+    # apolytikion_nativity_forefeast
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_nativity_forefeast"
+
     # apolytikion_prophet_daniel_and_three_servants
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_prophet_daniel_and_three_servants"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_prophet_daniel_and_three_servants"
 
     # apolytikion_saint_nicholas
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_nicholas"
