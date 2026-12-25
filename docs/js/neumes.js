@@ -647,6 +647,13 @@ neumes.forEach(function (ng, i)
         var wsWidth = doc.getTextWidth(" ");
         ngWidth += wsWidth;
     }
+    //### WORD BREAK NARROW ###
+    if (ng.br == 'wdn')
+    {
+        setFont('lyrics');
+        var wsnWidth = doc.getTextWidth(" ") / 2;
+        ngWidth += wsnWidth;
+    }
     //### WORD BREAK 2 ###
     if (ng.br == 'wd2')
     {
@@ -1272,6 +1279,28 @@ neumes.forEach(function (ng, i)
         else
         {
             ngWidth -= wsWidth;
+        }
+    }
+    //### WORD BREAK NARROW ###
+    if (ng.br == 'wdn')
+    {
+        //TODO check this
+        if (
+            ngX > startX &&
+            ngX + wsnWidth < pageWidth - startX
+        )
+        {
+            texts.push({
+                f: 'lyrics',
+                x: ngX,
+                y: ngY,
+                t: ' '
+            });
+            //ngWidth += wsnWidth;
+        }
+        else
+        {
+            ngWidth -= wsnWidth;
         }
     }
     //### WORD BREAK 2 ###
