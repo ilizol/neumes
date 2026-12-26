@@ -773,7 +773,7 @@ neumes.forEach(function (ng, i)
             var nbWidth = doc.getTextWidth(ng.nb);
             ngWidth += nbWidth;
         }
-        //### VARIA ###
+        //### VAREIA ###
         if (ng.v)
         {
             setFont('quality');
@@ -805,6 +805,13 @@ neumes.forEach(function (ng, i)
             ngWidth += n2Width;
             ngWidth += charSpace;
         }
+    }
+    //### NEUMES NARROW ###
+    if (ng.nn)
+    {
+        setFont('neumes');
+        var nnWidth = doc.getTextWidth(ng.nn) / 1.25;
+        ngWidth += nnWidth;
     }
     //### LYRICS ###
     if (ng.l && lFS)
@@ -1387,7 +1394,7 @@ neumes.forEach(function (ng, i)
             }
             else
             {
-                var xOffset = mtWidth;
+                var xOffset = ntWidth;
                 texts.push({
                     f: 'neumes_title',
                     x: currentX + xOffset,
@@ -1494,7 +1501,7 @@ neumes.forEach(function (ng, i)
             lxOffset += nbWidth;
             currentX += nbWidth;
         }
-        //### VARIA ###
+        //### VAREIA ###
         if (ng.v)
         {
             setFont('quality');
@@ -2723,6 +2730,69 @@ neumes.forEach(function (ng, i)
                 });
             }
             currentX += n2Width;
+        }
+    }
+    //### NEUMES NARROW ###
+    if (ng.nn)
+    {
+        var xOffset = nnWidth - nnWidth / 1.25;
+        var lxOffset = 0;
+        if (hasOpenTypeMarks)
+        {
+            //### SEQUENCE ###
+            //TODO change this
+            sequenceIndex++;
+            sequences.push({
+                f: 'neumes',
+                x: currentX - xOffset,
+                y: ngY,
+                t: ng.nn,
+                m: []
+            });
+        }
+        else
+        {
+            texts.push({
+                f: 'neumes',
+                x: currentX - xOffset,
+                y: ngY,
+                t: ng.nn
+            });
+        }
+        //### NEUMES PARTIAL NARROW ###
+        if (ng.npn)
+        {
+            if (hasOpenTypeMarks)
+            {
+                //### SEQUENCE MARKS ###
+                //TODO change this
+                sequences[sequenceIndex].m.push({
+                    mark: ng.npn,
+                    //color: neumesFontColor
+                    color: blackRGB
+                });
+            }
+            else
+            {
+                // var xOffset = nnWidth;
+                texts.push({
+                    f: 'neumes',
+                    x: currentX,
+                    y: ngY,
+                    t: ng.npn
+                });
+            }
+        }
+        //### LYRICS ###
+        if (ng.l && lFS)
+        {
+            lxOffset += (nnWidth / 2) - (lWidth / 2);
+            texts.push({
+                f: 'lyrics',
+                x: ngX + lxOffset,
+                y: ngY + lyricsDistance,
+                t: ng.l
+            });
         }
     }
     //### MARTYRIA ###

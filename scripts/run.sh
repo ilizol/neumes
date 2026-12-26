@@ -82,8 +82,8 @@ if [[ "$DEBUG" == "1" ]]; then
     ################################################################
     # TODO change this for debug
     # apolytikion_nativity
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_nativity" \
-        "${HTML_BASE}/apolytikion_nativity/apolytikion_nativity_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_nativity" \
+    #     "${HTML_BASE}/apolytikion_nativity/apolytikion_nativity_1.html"
 
     # apolytikion_nativity_forefeast
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_nativity_forefeast" \
@@ -121,6 +121,10 @@ if [[ "$DEBUG" == "1" ]]; then
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/idiomela_holy_cross_elevation" \
     #     "${HTML_BASE}/idiomela_holy_cross_elevation/idiomela_holy_cross_elevation_1.html"
 
+    # kontakion_nativity
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_nativity" \
+        "${HTML_BASE}/kontakion_nativity/kontakion_nativity_1.html"
+
     # kontakion_prophet_elias
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_prophet_elias" \
     #     "${HTML_BASE}/kontakion_prophet_elias/kontakion_prophet_elias_4.html"
@@ -147,7 +151,7 @@ if [[ "$DEBUG" == "1" ]]; then
     ################################################################
 else
     # apolytikion_nativity
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_nativity"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_nativity"
 
     # apolytikion_nativity_forefeast
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_nativity_forefeast"
@@ -172,6 +176,9 @@ else
 
     # idiomela_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="idiomela_holy_cross_elevation"
+
+    # kontakion_nativity
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_nativity"
 
     # kontakion_prophet_elias
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_prophet_elias"
