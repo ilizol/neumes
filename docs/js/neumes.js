@@ -2736,7 +2736,9 @@ neumes.forEach(function (ng, i)
     if (ng.nn)
     {
         var xOffset = nnWidth - nnWidth / 1.25;
-        var lxOffset = 0;
+        var lxOffset = - xOffset / 2;
+        // var xOffset = 0;
+        // var lxOffset = nnWidth - nnWidth / 1.25;
         if (hasOpenTypeMarks)
         {
             //### SEQUENCE ###

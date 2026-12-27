@@ -93,6 +93,10 @@ if [[ "$DEBUG" == "1" ]]; then
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_prophet_daniel_and_three_servants" \
     #     "${HTML_BASE}/apolytikion_prophet_daniel_and_three_servants/apolytikion_prophet_daniel_and_three_servants_1.html"
 
+    # apolytikion_protomartyr_stephen
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_protomartyr_stephen" \
+        "${HTML_BASE}/apolytikion_protomartyr_stephen/apolytikion_protomartyr_stephen_1.html"
+
     # apolytikion_saint_nicholas
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_saint_nicholas" \
     #     "${HTML_BASE}/apolytikion_saint_nicholas/apolytikion_saint_nicholas_1.html"
@@ -122,8 +126,8 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/idiomela_holy_cross_elevation/idiomela_holy_cross_elevation_1.html"
 
     # kontakion_nativity
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_nativity" \
-        "${HTML_BASE}/kontakion_nativity/kontakion_nativity_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_nativity" \
+    #     "${HTML_BASE}/kontakion_nativity/kontakion_nativity_1.html"
 
     # kontakion_prophet_elias
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_prophet_elias" \
@@ -159,6 +163,9 @@ else
     # apolytikion_prophet_daniel_and_three_servants
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_prophet_daniel_and_three_servants"
 
+    # apolytikion_protomartyr_stephen
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_protomartyr_stephen"
+
     # apolytikion_saint_nicholas
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_nicholas"
 
@@ -178,7 +185,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="idiomela_holy_cross_elevation"
 
     # kontakion_nativity
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_nativity"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_nativity"
 
     # kontakion_prophet_elias
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_prophet_elias"

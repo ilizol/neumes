@@ -416,7 +416,7 @@ neumes.push(
     {
         // "n": "\uE027", // chamili
         "nn": "\uE027", // chamili
-        "l": "Παι"
+        "l": "  Παι"
     },
     {
         "n": "\uE044", // petastiYpsiliRight
