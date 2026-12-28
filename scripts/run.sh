@@ -94,8 +94,8 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/apolytikion_prophet_daniel_and_three_servants/apolytikion_prophet_daniel_and_three_servants_1.html"
 
     # apolytikion_protomartyr_stephen
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_protomartyr_stephen" \
-        "${HTML_BASE}/apolytikion_protomartyr_stephen/apolytikion_protomartyr_stephen_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_protomartyr_stephen" \
+    #     "${HTML_BASE}/apolytikion_protomartyr_stephen/apolytikion_protomartyr_stephen_1.html"
 
     # apolytikion_saint_nicholas
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_saint_nicholas" \
@@ -137,6 +137,10 @@ if [[ "$DEBUG" == "1" ]]; then
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_prophet_elias" \
     #     "${HTML_BASE}/kontakion_prophet_elias/kontakion_prophet_elias_7.html"
 
+    # kontakion_protomartyr_stephen
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_protomartyr_stephen" \
+        "${HTML_BASE}/kontakion_protomartyr_stephen/kontakion_protomartyr_stephen_1.html"
+
     # kontakion_saint_spyridon
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_saint_spyridon" \
     #     "${HTML_BASE}/kontakion_saint_spyridon/kontakion_saint_spyridon_4.html"
@@ -164,7 +168,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_prophet_daniel_and_three_servants"
 
     # apolytikion_protomartyr_stephen
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_protomartyr_stephen"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_protomartyr_stephen"
 
     # apolytikion_saint_nicholas
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_saint_nicholas"
@@ -189,6 +193,9 @@ else
 
     # kontakion_prophet_elias
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_prophet_elias"
+
+    # kontakion_protomartyr_stephen
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_protomartyr_stephen"
 
     # kontakion_saint_john_theologian
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_john_theologian"

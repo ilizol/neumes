@@ -57,11 +57,14 @@ neumes.push(
         "nb": "\uE021", // apostrofos
         "n": "\uE024", // elafron
         "np": "\uE0D0", // klasmaAbove
-        "l": "ρον"
+        "l": "ρον",
+        //###### MARTYRIA ######
+        "mn": "\uE138", // martyriaNoteNi
+        "mpn": "\uE151" // martyriaDeltaBelow
     },
-    { "br": "wd" }, // WORD BREAK
     {
-        "n": "\uE000", // ison
+        // "n": "\uE000", // ison
+        "nn": "\uE000", // ison
         "l": "τον"
     },
     { "br": "wd" }, // WORD BREAK
@@ -113,7 +116,8 @@ neumes.push(
         "mpn": "\uE152" // martyriaAlphaBelow
     },
     {
-        "n": "\uE000", // ison
+        // "n": "\uE000", // ison
+        "nn": "\uE000", // ison
         "l": "και"
     },
     { "br": "wd" }, // WORD BREAK
@@ -146,11 +150,14 @@ neumes.push(
         "nb": "\uE021", // apostrofos
         "n": "\uE024", // elafron
         "np": "\uE0D0", // klasmaAbove
-        "l": "ον"
+        "l": "ον",
+        //###### MARTYRIA ######
+        "mn": "\uE138", // martyriaNoteNi
+        "mpn": "\uE151" // martyriaDeltaBelow
     },
-    { "br": "wd" }, // WORD BREAK
     {
-        "n": "\uE000", // ison
+        // "n": "\uE000", // ison
+        "nn": "\uE000", // ison
         "l": "τω"
     },
     { "br": "wd" }, // WORD BREAK
@@ -245,11 +252,14 @@ neumes.push(
     {
         "n": "\uE021", // apostrofos
         "np": "\uE0D0", // klasmaAbove
-        "l": "νων"
+        "l": "νων   ",
+        //###### MARTYRIA ######
+        "mn": "\uE13C", // martyriaNoteDi
+        "mpn": "\uE155" // martyriaDeltaDottedBelow
     },
-    { "br": "wd" }, // WORD BREAK
     {
-        "n": "\uE021", // apostrofos
+        // "n": "\uE021", // apostrofos
+        "nn": "\uE021", // apostrofos
         "l": "δο"
     },
     {
@@ -283,8 +293,8 @@ neumes.push(
         "np": "\uE0D0", // klasmaAbove
         "l": "σι",
         //###### MARTYRIA ######
-        "m": "\uE139", // martyriaNotePa
-        "mp": "\uE152" // martyriaAlphaBelow
+        "mn": "\uE139", // martyriaNotePa
+        "mpn": "\uE152" // martyriaAlphaBelow
     },
     {
         "n": "\uE001", // oligon
@@ -331,9 +341,11 @@ neumes.push(
     {
         "n": "\uE021", // apostrofos
         "np": "\uE0D0", // klasmaAbove
-        "l": "ρος"
+        "l": "ρος ",
+        //###### MARTYRIA ######
+        "m": "\uE13C", // martyriaNoteDi
+        "mp": "\uE155" // martyriaDeltaDottedBelow
     },
-    { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE021", // apostrofos
         "l": "ο"
