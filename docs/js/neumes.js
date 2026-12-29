@@ -578,6 +578,11 @@ neumes.forEach(function (ng, i)
         setFont('martyria');
         var mnWidth = doc.getTextWidth(ng.mn) / 1.5;
         ngWidth += mnWidth;
+        //TODO check this
+        if (lineNum == 1 && lineTextIndex == 0)
+        {
+            ngY = neumesStartY;
+        }
     }
     //### MARTYRIA RIGHT ###
     if (ng.mr)
@@ -2940,6 +2945,30 @@ neumes.forEach(function (ng, i)
                     x: currentX + xOffset,
                     y: ngY + martyriaDistance,
                     t: ng.mpn
+                });
+            }
+        }
+        //### MARTYRIA FTHORA NARROW ###
+        if (ng.mfn)
+        {
+            if (hasOpenTypeMarks)
+            {
+                //### SEQUENCE MARKS ###
+                //TODO change this
+                sequences[sequenceIndex].m.push({
+                    mark: ng.mfn,
+                    //color: martyriaFontColor
+                    //color: fthoraFontColor
+                    color: redRGB
+                });
+            }
+            else
+            {
+                texts.push({
+                    f: 'fthora',
+                    x: currentX,
+                    y: ngY + martyriaDistance,
+                    t: ng.mfn
                 });
             }
         }

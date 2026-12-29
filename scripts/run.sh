@@ -138,8 +138,8 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/kontakion_prophet_elias/kontakion_prophet_elias_7.html"
 
     # kontakion_protomartyr_stephen
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_protomartyr_stephen" \
-        "${HTML_BASE}/kontakion_protomartyr_stephen/kontakion_protomartyr_stephen_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_protomartyr_stephen" \
+    #     "${HTML_BASE}/kontakion_protomartyr_stephen/kontakion_protomartyr_stephen_1.html"
 
     # kontakion_saint_spyridon
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_saint_spyridon" \
@@ -152,6 +152,18 @@ if [[ "$DEBUG" == "1" ]]; then
     # test_martyria_fthora
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyria_fthora" \
     #     "${HTML_BASE}/test_martyria_fthora/test_martyria_fthora_1.html"
+
+	# test_martyria_fthora_narrow
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyria_fthora_narrow" \
+        "${HTML_BASE}/test_martyria_fthora_narrow/test_martyria_fthora_narrow_1.html"
+
+    # test_martyrias
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyrias" \
+    #     "${HTML_BASE}/test_martyrias/test_martyrias_1.html"
+
+	# test_martyrias_narrow
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyrias_narrow" \
+        "${HTML_BASE}/test_martyrias_narrow/test_martyrias_narrow_1.html"
 
     # test_mode_key
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_mode_key" \
@@ -195,7 +207,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_prophet_elias"
 
     # kontakion_protomartyr_stephen
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_protomartyr_stephen"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_protomartyr_stephen"
 
     # kontakion_saint_john_theologian
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_saint_john_theologian"
@@ -212,8 +224,14 @@ else
     # test_martyria_fthora
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyria_fthora"
 
+    # test_martyria_fthora_narrow
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyria_fthora_narrow"
+
     # test_martyrias
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyrias"
+
+    # test_martyrias_narrow
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyrias_narrow"
 
     # test_mode_key
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_mode_key"
