@@ -2901,7 +2901,8 @@ neumes.forEach(function (ng, i)
     //### MARTYRIA NARROW ###
     if (ng.mn)
     {
-        var xOffset = mnWidth - mnWidth / 1.5;
+        //TODO check this
+        var xOffset = mnWidth - mnWidth / 1.25;
         if (hasOpenTypeMarks)
         {
             //### SEQUENCE ###
