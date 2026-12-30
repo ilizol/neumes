@@ -811,13 +811,6 @@ neumes.forEach(function (ng, i)
             ngWidth += charSpace;
         }
     }
-    //### NEUMES NARROW ###
-    if (ng.nn)
-    {
-        setFont('neumes');
-        var nnWidth = doc.getTextWidth(ng.nn) / 1.25;
-        ngWidth += nnWidth;
-    }
     //### LYRICS ###
     if (ng.l && lFS)
     {
@@ -2737,71 +2730,6 @@ neumes.forEach(function (ng, i)
             currentX += n2Width;
         }
     }
-    //### NEUMES NARROW ###
-    if (ng.nn)
-    {
-        var xOffset = nnWidth - nnWidth / 1.25;
-        var lxOffset = - xOffset / 2;
-        // var xOffset = 0;
-        // var lxOffset = nnWidth - nnWidth / 1.25;
-        if (hasOpenTypeMarks)
-        {
-            //### SEQUENCE ###
-            //TODO change this
-            sequenceIndex++;
-            sequences.push({
-                f: 'neumes',
-                x: currentX - xOffset,
-                y: ngY,
-                t: ng.nn,
-                m: []
-            });
-        }
-        else
-        {
-            texts.push({
-                f: 'neumes',
-                x: currentX - xOffset,
-                y: ngY,
-                t: ng.nn
-            });
-        }
-        //### NEUMES PARTIAL NARROW ###
-        if (ng.npn)
-        {
-            if (hasOpenTypeMarks)
-            {
-                //### SEQUENCE MARKS ###
-                //TODO change this
-                sequences[sequenceIndex].m.push({
-                    mark: ng.npn,
-                    //color: neumesFontColor
-                    color: blackRGB
-                });
-            }
-            else
-            {
-                // var xOffset = nnWidth;
-                texts.push({
-                    f: 'neumes',
-                    x: currentX,
-                    y: ngY,
-                    t: ng.npn
-                });
-            }
-        }
-        //### LYRICS ###
-        if (ng.l && lFS)
-        {
-            lxOffset += (nnWidth / 2) - (lWidth / 2);
-            texts.push({
-                f: 'lyrics',
-                x: ngX + lxOffset,
-                y: ngY + lyricsDistance,
-                t: ng.l
-            });
-        }
-    }
     //### MARTYRIA ###
     if (ng.m)
     {
@@ -2973,7 +2901,7 @@ neumes.forEach(function (ng, i)
                 });
             }
         }
-        currentX += mnWidth + xOffset / 2;
+        currentX += mnWidth + xOffset * 1.5;
         //### MARTYRIA DIASTOLE NARROW ###
         if (ng.mdn)
         {

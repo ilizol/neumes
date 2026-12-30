@@ -235,12 +235,11 @@ neumes.push(
         "np": "\uE0D0", // klasmaAbove
         "l": "ων",
         //###### MARTYRIA ######
-        "m": "\uE13C", // martyriaNoteDi
-        "mp": "\uE159" // martyriaSoftChromaticDiBelow
+        "mn": "\uE13C", // martyriaNoteDi
+        "mpn": "\uE159" // martyriaSoftChromaticDiBelow
     },
     {
-        // "n": "\uE024", // elafron
-        "nn": "\uE024", // elafron
+        "n": "\uE024", // elafron
         "l": "α"
     },
     {
@@ -343,8 +342,7 @@ neumes.push(
         "mpn": "\uE159" // martyriaSoftChromaticDiBelow
     },
     {
-        // "n": "\uE000", // ison
-        "nn": "\uE000", // ison
+        "n": "\uE000", // ison
         "l": "αυ"
     },
     {
@@ -387,8 +385,7 @@ neumes.push(
         "mpn": "\uE159" // martyriaSoftChromaticDiBelow
     },
     {
-        // "n": "\uE000", // ison
-        "nn": "\uE000", // ison
+        "n": "\uE000", // ison
         "l": "υ"
     },
     {

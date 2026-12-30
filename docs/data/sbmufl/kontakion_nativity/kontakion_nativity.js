@@ -63,8 +63,7 @@ neumes.push(
         "mpn": "\uE151" // martyriaDeltaBelow
     },
     {
-        // "n": "\uE000", // ison
-        "nn": "\uE000", // ison
+        "n": "\uE000", // ison
         "l": "τον"
     },
     { "br": "wd" }, // WORD BREAK
@@ -116,26 +115,25 @@ neumes.push(
         "mpn": "\uE152" // martyriaAlphaBelow
     },
     {
-        // "n": "\uE000", // ison
-        "nn": "\uE000", // ison
+        "n": "\uE000", // ison
         "l": "και"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE000", // ison
         "l": "η"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE084", // oligonIsonKentimata
         "l": "γη"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE024", // elafron
         "l": "το"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE043", // petastiKentima
         "np": "\uE0D1", // klasmaBelow
@@ -156,8 +154,7 @@ neumes.push(
         "mpn": "\uE151" // martyriaDeltaBelow
     },
     {
-        // "n": "\uE000", // ison
-        "nn": "\uE000", // ison
+        "n": "\uE000", // ison
         "l": "τω"
     },
     { "br": "wd" }, // WORD BREAK
@@ -258,8 +255,7 @@ neumes.push(
         "mpn": "\uE155" // martyriaDeltaDottedBelow
     },
     {
-        // "n": "\uE021", // apostrofos
-        "nn": "\uE021", // apostrofos
+        "n": "\uE021", // apostrofos
         "l": "δο"
     },
     {
@@ -385,8 +381,7 @@ neumes.push(
         "mpn": "\uE152" // martyriaAlphaBelow
     },
     {
-        // "n": "\uE001", // oligon
-        "nn": "\uE001", // oligon
+        "n": "\uE001", // oligon
         "l": "δι"
     },
     { "br": "wd" }, // WORD BREAK
@@ -426,9 +421,8 @@ neumes.push(
         "mpn": "\uE155" // martyriaDeltaDottedBelow
     },
     {
-        // "n": "\uE027", // chamili
-        "nn": "\uE027", // chamili
-        "l": "  Παι"
+        "n": "\uE027", // chamili
+        "l": "Παι"
     },
     {
         "n": "\uE044", // petastiYpsiliRight

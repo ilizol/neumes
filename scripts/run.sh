@@ -116,8 +116,8 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/exams_2020/exams_2020_2.html"
 
     # exams_2022
-    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2022" \
-    #     "${HTML_BASE}/exams_2022/exams_2022_1.html"
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2022" \
+        "${HTML_BASE}/exams_2022/exams_2022_1.html"
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/exams_2022" \
     #     "${HTML_BASE}/exams_2022/exams_2022_2.html"
 
@@ -154,16 +154,16 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/test_martyria_fthora/test_martyria_fthora_1.html"
 
 	# test_martyria_fthora_narrow
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyria_fthora_narrow" \
-        "${HTML_BASE}/test_martyria_fthora_narrow/test_martyria_fthora_narrow_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyria_fthora_narrow" \
+    #     "${HTML_BASE}/test_martyria_fthora_narrow/test_martyria_fthora_narrow_1.html"
 
     # test_martyrias
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyrias" \
     #     "${HTML_BASE}/test_martyrias/test_martyrias_1.html"
 
 	# test_martyrias_narrow
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyrias_narrow" \
-        "${HTML_BASE}/test_martyrias_narrow/test_martyrias_narrow_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyrias_narrow" \
+    #     "${HTML_BASE}/test_martyrias_narrow/test_martyrias_narrow_1.html"
 
     # test_mode_key
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_mode_key" \
@@ -195,7 +195,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="exams_2020"
 
     # exams_2022
-    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="exams_2022"
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="exams_2022"
 
     # idiomela_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="idiomela_holy_cross_elevation"
@@ -225,13 +225,13 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyria_fthora"
 
     # test_martyria_fthora_narrow
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyria_fthora_narrow"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyria_fthora_narrow"
 
     # test_martyrias
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyrias"
 
     # test_martyrias_narrow
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyrias_narrow"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyrias_narrow"
 
     # test_mode_key
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_mode_key"

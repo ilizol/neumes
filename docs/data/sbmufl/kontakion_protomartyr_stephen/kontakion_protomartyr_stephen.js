@@ -65,8 +65,7 @@ neumes.push(
         "mpn": "\uE151" // martyriaDeltaBelow
     },
     {
-        // "n": "\uE000", // ison
-        "nn": "\uE000", // ison
+        "n": "\uE000", // ison
         "l": "δι"
     },
     {
@@ -118,16 +117,15 @@ neumes.push(
         "mpn": "\uE152" // martyriaAlphaBelow
     },
     {
-        // "n": "\uE000", // ison
-        "nn": "\uE000", // ison
+        "n": "\uE000", // ison
         "l": "και"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE000", // ison
         "l": "ο"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE084", // oligonIsonKentimata
         "l": "δου"
@@ -136,7 +134,7 @@ neumes.push(
         "n": "\uE024", // elafron
         "l": "λος"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE043", // petastiKentima
         "np": "\uE0D1", // klasmaBelow
@@ -157,8 +155,7 @@ neumes.push(
         "mpn": "\uE151" // martyriaDeltaBelow
     },
     {
-        // "n": "\uE000", // ison
-        "nn": "\uE000", // ison
+        "n": "\uE000", // ison
         "l": "α"
     },
     {
@@ -206,8 +203,8 @@ neumes.push(
         "np": "\uE0D0", // klasmaAbove
         "l": "μει",
         //###### MARTYRIA ######
-        "m": "\uE139", // martyriaNotePa
-        "mp": "\uE152" // martyriaAlphaBelow
+        "mn": "\uE139", // martyriaNotePa
+        "mpn": "\uE152" // martyriaAlphaBelow
     },
     {
         "n": "\uE043", // petastiKentima
@@ -371,15 +368,14 @@ neumes.push(
         "mpn": "\uE152" // martyriaAlphaBelow
     },
     {
-        // "n": "\uE001", // oligon
-        "nn": "\uE001", // oligon
+        "n": "\uE001", // oligon
         "l": "δι"
     },
     {
         "n": "\uE001", // oligon
         "l": "α"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE001", // oligon
         "l": "του"
@@ -388,12 +384,12 @@ neumes.push(
         "n": "\uE000", // ison
         "l": "το"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE021", // apostrofos
         "l": "και"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE000", // ison
         "l": "τε"
@@ -415,11 +411,10 @@ neumes.push(
         "mpn": "\uE155" // martyriaDeltaDottedBelow
     },
     {
-        // "n": "\uE026", // elafronApostrofos
-        "nn": "\uE026", // elafronApostrofos
+        "n": "\uE026", // elafronApostrofos
         "l": "ο"
     },
-    { "br": "wd" }, // WORD BREAK
+    { "br": "wdn" }, // WORD BREAK
     {
         "n": "\uE001", // oligon
         "l": "Πρω"
