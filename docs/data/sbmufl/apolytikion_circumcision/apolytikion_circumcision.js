@@ -212,7 +212,7 @@ neumes.push(
     { "br": "wd" }, // WORD BREAK
     {
         "n": "\uE000", // ison
-        "l": "βου"
+        "l": "θε"
     },
     {
         "n": "\uE001", // oligon
