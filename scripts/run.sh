@@ -130,8 +130,8 @@ if [[ "$DEBUG" == "1" ]]; then
     #     "${HTML_BASE}/idiomela_holy_cross_elevation/idiomela_holy_cross_elevation_1.html"
 
     # kontakion_circumcision
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_circumcision" \
-        "${HTML_BASE}/kontakion_circumcision/kontakion_circumcision_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_circumcision" \
+    #     "${HTML_BASE}/kontakion_circumcision/kontakion_circumcision_1.html"
 
     # kontakion_nativity
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_nativity" \
@@ -165,6 +165,10 @@ if [[ "$DEBUG" == "1" ]]; then
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyria_fthora_narrow" \
     #     "${HTML_BASE}/test_martyria_fthora_narrow/test_martyria_fthora_narrow_1.html"
 
+	# test_martyria_fthora_narrow_2
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyria_fthora_narrow_2" \
+        "${HTML_BASE}/test_martyria_fthora_narrow_2/test_martyria_fthora_narrow_2_1.html"
+
     # test_martyrias
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyrias" \
     #     "${HTML_BASE}/test_martyrias/test_martyrias_1.html"
@@ -172,6 +176,11 @@ if [[ "$DEBUG" == "1" ]]; then
 	# test_martyrias_narrow
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyrias_narrow" \
     #     "${HTML_BASE}/test_martyrias_narrow/test_martyrias_narrow_1.html"
+
+
+	# test_martyrias_narrow_2
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_martyrias_narrow_2" \
+        "${HTML_BASE}/test_martyrias_narrow_2/test_martyrias_narrow_2_1.html"
 
     # test_mode_key
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/test_mode_key" \
@@ -212,7 +221,7 @@ else
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="idiomela_holy_cross_elevation"
 
     # kontakion_circumcision
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_circumcision"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_circumcision"
 
     # kontakion_nativity
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_nativity"
@@ -241,11 +250,17 @@ else
     # test_martyria_fthora_narrow
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyria_fthora_narrow"
 
+    # test_martyria_fthora_narrow_2
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyria_fthora_narrow_2"
+
     # test_martyrias
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyrias"
 
     # test_martyrias_narrow
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyrias_narrow"
+
+    # test_martyrias_narrow_2
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_martyrias_narrow_2"
 
     # test_mode_key
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="test_mode_key"
