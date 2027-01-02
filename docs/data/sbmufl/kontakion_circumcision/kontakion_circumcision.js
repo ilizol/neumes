@@ -136,11 +136,11 @@ neumes.push(
     {
         "n": "\uE043", // petastiKentima
         "np": "\uE0D1", // klasmaBelow
-        "l": "πται"
+        "l": "πται "
     },
     {
         "n": "\uE021", // apostrofos
-        "l": "σμα"
+        "l": " σμα"
     },
     {
         // "n": "\uE025", // runningElafron
