@@ -82,8 +82,8 @@ if [[ "$DEBUG" == "1" ]]; then
     ################################################################
     # TODO change this for debug
     # apolytikion_circumcision
-    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_circumcision" \
-        "${HTML_BASE}/apolytikion_circumcision/apolytikion_circumcision_1.html"
+    # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_circumcision" \
+    #     "${HTML_BASE}/apolytikion_circumcision/apolytikion_circumcision_1.html"
 
     # apolytikion_nativity
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/apolytikion_nativity" \
@@ -128,6 +128,10 @@ if [[ "$DEBUG" == "1" ]]; then
     # idiomela_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/idiomela_holy_cross_elevation" \
     #     "${HTML_BASE}/idiomela_holy_cross_elevation/idiomela_holy_cross_elevation_1.html"
+
+    # kontakion_circumcision
+    "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_circumcision" \
+        "${HTML_BASE}/kontakion_circumcision/kontakion_circumcision_1.html"
 
     # kontakion_nativity
     # "${HTML_TO_PDF_RUN[@]}" --output-dir "${PDF_BASE}/kontakion_nativity" \
@@ -175,7 +179,7 @@ if [[ "$DEBUG" == "1" ]]; then
     ################################################################
 else
     # apolytikion_circumcision
-    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_circumcision"
+    # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_circumcision"
 
     # apolytikion_nativity
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="apolytikion_nativity"
@@ -206,6 +210,9 @@ else
 
     # idiomela_holy_cross_elevation
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="idiomela_holy_cross_elevation"
+
+    # kontakion_circumcision
+    "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_circumcision"
 
     # kontakion_nativity
     # "${HTML_TO_PDF_RUN[@]}" --suffix-dir="kontakion_nativity"

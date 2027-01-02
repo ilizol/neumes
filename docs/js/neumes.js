@@ -205,7 +205,7 @@ var dropcapsFont = "Alegreya-Bold";
 //### DROPCAPS SMALL
 var dropcapsSmallFont = "Alegreya-Bold";
 //### MUSIC FONT FAMILY
-var musicFontFamily = window.musicFontFamily || "NeumeSans";
+var musicFontFamily = window.musicFontFamily || "Almouzios";
 //var musicFontFamily = "Almouzios";
 //var musicFontFamily = "Byzantinografos";
 //var musicFontFamily = "KAAlmouzios";
@@ -289,7 +289,7 @@ var tFS = fontSizesConfig.tFS !== undefined ? fontSizesConfig.tFS : 16;
 var t2FS = fontSizesConfig.t2FS !== undefined ? fontSizesConfig.t2FS : 14;
 var dFS = fontSizesConfig.dFS !== undefined ? fontSizesConfig.dFS : 40;
 var dsFS = fontSizesConfig.dsFS !== undefined ? fontSizesConfig.dsFS : 30;
-var nFS = fontSizesConfig.nFS !== undefined ? fontSizesConfig.nFS : 30;
+var nFS = fontSizesConfig.nFS !== undefined ? fontSizesConfig.nFS : 26;
 var eFS = fontSizesConfig.eFS !== undefined ? fontSizesConfig.eFS : nFS;
 var iFS = fontSizesConfig.iFS !== undefined ? fontSizesConfig.iFS : 12;
 // ISON PARENTHESIS
@@ -578,6 +578,18 @@ neumes.forEach(function (ng, i)
         setFont('martyria');
         var mnWidth = doc.getTextWidth(ng.mn) / 1.5;
         ngWidth += mnWidth;
+        //TODO check this
+        if (lineNum == 1 && lineTextIndex == 0)
+        {
+            ngY = neumesStartY;
+        }
+    }
+    //### MARTYRIA NARROW 2 ###
+    if (ng.mn2)
+    {
+        setFont('martyria');
+        var mn2Width = doc.getTextWidth(ng.mn2) / 2.75;
+        ngWidth += mn2Width;
         //TODO check this
         if (lineNum == 1 && lineTextIndex == 0)
         {
@@ -2911,6 +2923,82 @@ neumes.forEach(function (ng, i)
                 y: ngY + martyriaDistance,
                 t: ng.mdn
             });
+        }
+    }
+    //### MARTYRIA NARROW 2 ###
+    if (ng.mn2)
+    {
+        //TODO check this
+        var xOffset = mn2Width / 1.25;
+        if (hasOpenTypeMarks)
+        {
+            //### SEQUENCE ###
+            //TODO change this
+            sequenceIndex++;
+            sequences.push({
+                f: 'martyria',
+                x: currentX - xOffset,
+                y: ngY + martyriaDistance,
+                t: ng.mn2,
+                m: []
+            });
+        }
+        else
+        {
+            texts.push({
+                f: 'martyria',
+                x: currentX - xOffset,
+                y: ngY + martyriaDistance,
+                t: ng.mn2
+            });
+        }
+        //### MARTYRIA PARTIAL NARROW 2 ###
+        if (ng.mpn2)
+        {
+            if (hasOpenTypeMarks)
+            {
+                //### SEQUENCE MARKS ###
+                //TODO change this
+                sequences[sequenceIndex].m.push({
+                    mark: ng.mpn2,
+                    //color: martyriaFontColor
+                    color: redRGB
+                });
+            }
+            else
+            {
+                // var xOffset = mnWidth;
+                texts.push({
+                    f: 'martyria',
+                    x: currentX + xOffset,
+                    y: ngY + martyriaDistance,
+                    t: ng.mpn2
+                });
+            }
+        }
+        //### MARTYRIA FTHORA NARROW 2 ###
+        if (ng.mfn2)
+        {
+            if (hasOpenTypeMarks)
+            {
+                //### SEQUENCE MARKS ###
+                //TODO change this
+                sequences[sequenceIndex].m.push({
+                    mark: ng.mfn2,
+                    //color: martyriaFontColor
+                    //color: fthoraFontColor
+                    color: redRGB
+                });
+            }
+            else
+            {
+                texts.push({
+                    f: 'fthora',
+                    x: currentX,
+                    y: ngY + martyriaDistance,
+                    t: ng.mfn2
+                });
+            }
         }
     }
     //### MARTYRIA RIGHT ###
